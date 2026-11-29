@@ -1,0 +1,32 @@
+{
+  "source": "https://pitchfork.com/reviews/albums/18028-daft-punk-random-access-memories/",
+  "artist": "Daft Punk",
+  "album": "Random Access Memories",
+  "published": "2013-05-20",
+  "edition_id": "a8308466-dd18-4912-9192-ccd0eb1878e0",
+  "edition_date": "2013-05-21",
+  "country": "US",
+  "track_titles": [
+    "Give Life Back to Music",
+    "The Game of Love",
+    "Giorgio by Moroder",
+    "Within",
+    "Instant Crush",
+    "Lose Yourself to Dance",
+    "Touch",
+    "Get Lucky",
+    "Beyond",
+    "Motherboard",
+    "Fragments of Time",
+    "Doin’ It Right",
+    "Contact"
+  ],
+  "resolution_note": "Original 2013 US Columbia CD, 13 tracks. The review covers the original album and discusses its closing track Contact. This selection excludes the 2023 anniversary edition and the Japanese bonus track edition. The review does not identify a physical pressing; this manifest selects the original 13-track program as a documented representative edition.",
+  "passages": [
+    {
+      "text": "a mix of disco, soft rock, and prog-pop",
+      "scope": "album"
+    }
+  ],
+  "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/blob/main/reviews.csv"
+}

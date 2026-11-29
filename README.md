@@ -1,5 +1,7 @@
 # Fixture playlist prototype
 
+For real reviewed-album preparation, see [Reviewed album ingestion](docs/ingestion.md).
+
 Issue #16 establishes the executable fixture boundary. It does not call MusicBrainz,
 AcousticBrainz, a model, or Spotify. All recordings and review passages are synthetic.
 

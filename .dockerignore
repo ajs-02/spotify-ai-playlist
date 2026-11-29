@@ -1,0 +1,8 @@
+# Keep build context limited to application source and dependency metadata.
+*
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!src/
+!src/**
+**/__pycache__/

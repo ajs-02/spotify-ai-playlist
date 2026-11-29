@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.aws/
+.venv/
+__pycache__/
+node_modules/
+.uv-cache/
+.test-postgres/
+.pytest_cache/
+.mypy_cache/
+artifacts/
+*.egg-info/

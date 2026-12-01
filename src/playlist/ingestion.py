@@ -74,6 +74,10 @@ class ReviewInput(Contract):
         return self
 
 
+class BatchInput(Contract):
+    reviews: list[ReviewInput] = Field(min_length=1)
+
+
 DDL = """
 CREATE TABLE IF NOT EXISTS curated_recordings (
     recording_id uuid PRIMARY KEY, payload jsonb NOT NULL
@@ -94,6 +98,12 @@ CREATE TABLE IF NOT EXISTS ingestion_attempts (
     id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     attempted_at timestamptz NOT NULL DEFAULT now(), payload jsonb NOT NULL
 );
+CREATE TABLE IF NOT EXISTS ingestion_checkpoints (
+    source text PRIMARY KEY, input_version text NOT NULL, report jsonb NOT NULL
+);
+CREATE TABLE IF NOT EXISTS ingestion_responses (
+    url text PRIMARY KEY, response bytea NOT NULL
+);
 """
 
 
@@ -105,6 +115,11 @@ def _finite_number(value: Any) -> float | None:
     if isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value):
         return float(value)
     return None
+
+
+def _retryable(reason: str) -> bool:
+    return (reason in {"transport_or_json_error", "http_408", "http_429"}
+            or reason.startswith("http_5") and len(reason) == 8 and reason[5:].isdigit())
 
 
 def _cache(directory: Path, url: str, data: Json) -> Json:
@@ -152,6 +167,11 @@ def ingest_review(dsn: str, review: ReviewInput, artifacts: Path, *,
     A curator must supply a documented edition decision. Search ranking alone is
     never accepted as proof that an edition matches the review.
     """
+    return _ingest_review(dsn, review, artifacts, get_json, checkpoint=None)
+
+
+def _ingest_review(dsn: str, review: ReviewInput, artifacts: Path,
+                   get_json: GetJson, checkpoint: str | None) -> Json:
     release_url = f"https://musicbrainz.org/ws/2/release/{review.edition_id}?inc=recordings+artist-credits&fmt=json"
     report: Json = {"source": review.source, "retained": False, "eligible": [],
                     "missing": [], "invalid_features": [], "failures": [], "verified": [],
@@ -217,6 +237,8 @@ def ingest_review(dsn: str, review: ReviewInput, artifacts: Path, *,
                      "duration_seconds": track["duration_seconds"], "features": features,
                      "highlevel": documents.get("high-level", {}).get("highlevel", {}),
                      "features_valid": features_valid, "provenance": provenance})
+    if report["failures"]:
+        report["eligible"] = []
     with psycopg.connect(dsn, connect_timeout=5) as connection:
         connection.execute(DDL)
         connection.execute("LOCK TABLE curated_reviews IN SHARE ROW EXCLUSIVE MODE")
@@ -253,7 +275,66 @@ def ingest_review(dsn: str, review: ReviewInput, artifacts: Path, *,
             connection.execute("DELETE FROM curated_releases WHERE release_id NOT IN (SELECT release_id FROM curated_reviews)")
             connection.execute("DELETE FROM curated_recordings WHERE recording_id NOT IN (SELECT recording_id FROM curated_memberships)")
         connection.execute("INSERT INTO ingestion_attempts (payload) VALUES (%s::jsonb)", (_encode(report),))
+        if checkpoint is None:
+            connection.execute("DELETE FROM ingestion_checkpoints WHERE source=%s", (review.source,))
+        else:
+            connection.execute("""INSERT INTO ingestion_checkpoints VALUES (%s, %s, %s::jsonb)
+                ON CONFLICT (source) DO UPDATE SET
+                input_version=EXCLUDED.input_version, report=EXCLUDED.report""",
+                (review.source, checkpoint, _encode(report)))
     return report
+
+
+def ingest_batch(dsn: str, reviews: list[ReviewInput], artifacts: Path, *,
+                 get_json: GetJson = fetch_json) -> Json:
+    """Resume identical reviewed inputs using durable per-review checkpoints."""
+    inputs: dict[str, tuple[ReviewInput, str]] = {}
+    for review in reviews:
+        version = hashlib.sha256(_encode(review.model_dump(mode="json")).encode()).hexdigest()
+        if review.source in inputs and inputs[review.source][1] != version:
+            raise ValueError("A batch cannot contain conflicting inputs for one review source")
+        inputs[review.source] = (review, version)
+    result: Json = {"schema_version": 1, "reports": [], "resumed": []}
+    with psycopg.connect(dsn, autocommit=True, connect_timeout=5) as connection:
+        # Serialize batch runners; the session releases this lock even after a crash.
+        connection.execute("SELECT pg_advisory_lock(180018)")
+        connection.execute(DDL)
+        failures: dict[str, str] = {}
+
+        def selected_response(url: str) -> Json | None:
+            if url in failures:
+                raise ProviderFailure(failures[url])
+            cached = connection.execute(
+                "SELECT response FROM ingestion_responses WHERE url=%s", (url,)).fetchone()
+            if cached:
+                entry = json.loads(gzip.decompress(cached[0]))
+            else:
+                try:
+                    entry = {"document": get_json(url)}
+                except ProviderFailure as exc:
+                    reason = str(exc)
+                    failures[url] = reason
+                    if _retryable(reason):
+                        raise
+                    entry = {"failure": reason}
+                connection.execute("INSERT INTO ingestion_responses VALUES (%s, %s)",
+                                   (url, gzip.compress(_encode(entry).encode(), mtime=0)))
+            if "failure" in entry:
+                raise ProviderFailure(entry["failure"])
+            document: Json | None = entry["document"]
+            return document
+
+        for review, version in inputs.values():
+            row = connection.execute(
+                "SELECT input_version, report FROM ingestion_checkpoints WHERE source=%s",
+                (review.source,)).fetchone()
+            if row and row[0] == version and not any(_retryable(f["reason"]) for f in row[1]["failures"]):
+                report = row[1]
+                result["resumed"].append(review.source)
+            else:
+                report = _ingest_review(dsn, review, artifacts, selected_response, checkpoint=version)
+            result["reports"].append(report)
+    return result
 
 
 def export_catalog(dsn: str) -> Json:

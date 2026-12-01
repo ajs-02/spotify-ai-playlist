@@ -6,6 +6,7 @@ from uuid import uuid4
 import psycopg
 from .workflow import run_fixture
 from .ingestion import BatchInput, ReviewInput, ingest_batch, ingest_review, export_catalog
+from .coverage import CoverageInput, CoverageSample, freeze_coverage, measure_coverage
 
 
 def _export_catalog(dsn: str, output: Path) -> str:
@@ -20,10 +21,29 @@ def _export_catalog(dsn: str, output: Path) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Prepare a reviewed catalog or run the playlist fixture")
-    parser.add_argument("command", choices=["fixture-preview", "ingest-review", "ingest-batch", "export-catalog"])
+    parser.add_argument("command", choices=["fixture-preview", "ingest-review", "ingest-batch", "export-catalog",
+                                            "freeze-coverage", "measure-coverage"])
     parser.add_argument("--output", type=Path, default=Path("artifacts"))
     parser.add_argument("--input", type=Path, help="Curator-reviewed edition or batch manifest")
     args = parser.parse_args()
+    if args.command in {"freeze-coverage", "measure-coverage"}:
+        if not args.input:
+            parser.error(f"{args.command} requires --input")
+        try:
+            content = args.input.read_text(encoding="utf-8-sig")
+            if args.command == "freeze-coverage":
+                pool = CoverageInput.model_validate_json(content)
+                sample = freeze_coverage(pool.candidates, args.output / "sample.json")
+                print(f"Frozen 500 recordings: {args.output / 'sample.json'} ({sample.sample_id})")
+                return 0
+            sample = CoverageSample.model_validate_json(content)
+            run_output = args.output / f"run-{uuid4()}"
+            report = measure_coverage(sample, run_output)
+            print(json.dumps(report["summary"], indent=2))
+            print(f"Coverage report: {run_output / 'report.json'}")
+            return 0 if report["complete"] else 1
+        except (ValueError, OSError) as exc:
+            parser.exit(1, f"Coverage failed: {exc}\n")
     dsn = os.environ.get("DATABASE_URL")
     if not dsn:
         parser.exit(2, "DATABASE_URL is required. See README.md.\n")

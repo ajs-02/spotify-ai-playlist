@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "sample_id": "28934f846c5fbf865be2fce92e6bae784cfdcb475e58ed50b8e37c9f8774cc3f",
-  "pool_id": "2ef5e306204ccca5174c36522182bb0cad946a3482b21cd167bc365fdf9f6bf4",
-  "unique_candidates": 806,
+  "sample_id": "3ba5f917cb65ab7dbceb35f6690d63fe0e7669872fd42cea4bdeaafd6f0439f5",
+  "pool_id": "8954151aad2815bd9de1385fe5419db3b13d419a3403dc4324cb2fdc897ca5d5",
+  "unique_candidates": 794,
   "method": "genre-period-artist-round-robin-v1",
   "recordings": [
     {
@@ -287,54 +287,6 @@
               {
                 "schema_version": 1,
                 "text": "I heard somewhere that a person's tastes change every seven years. This would explain the sudden appeal of mushrooms ...",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
-      "recording_id": "76ad2d53-3200-4869-b259-8aa3277ad9d2",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "76ad2d53-3200-4869-b259-8aa3277ad9d2",
-          "track_title": "Migration",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
                 "scope": "album",
                 "track_titles": []
               }
@@ -1188,54 +1140,6 @@
               {
                 "schema_version": 1,
                 "text": "Tropicália legends unite for their first studio album in 35 years, which includes songwriting contributions from Jorge Ben and Tom",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
-      "recording_id": "0b535f4a-3c5a-4da8-8a5c-2b8f261e92cf",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "0b535f4a-3c5a-4da8-8a5c-2b8f261e92cf",
-          "track_title": "Poverty and Its Opposite",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
                 "scope": "album",
                 "track_titles": []
               }
@@ -2116,54 +2020,6 @@
     },
     {
       "schema_version": 1,
-      "recording_id": "8313f4dd-0c74-4381-b930-f32f9ad5ef15",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "8313f4dd-0c74-4381-b930-f32f9ad5ef15",
-          "track_title": "Recording Angel",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
       "recording_id": "c0289433-b6a7-426a-8aa7-c2617335a606",
       "provenance": [
         {
@@ -3011,54 +2867,6 @@
               {
                 "schema_version": 1,
                 "text": "Absorbing influences from the natural world and working with collaborators like Lido Pimienta, the Colombian group pushes its habitual electro-tropicalia",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
-      "recording_id": "6210549f-9d1b-407b-b5fe-f76e1b0b6683",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "6210549f-9d1b-407b-b5fe-f76e1b0b6683",
-          "track_title": "Sorrow and Its Opposite",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
                 "scope": "album",
                 "track_titles": []
               }
@@ -3932,54 +3740,6 @@
     },
     {
       "schema_version": 1,
-      "recording_id": "ff6b354e-0f2d-4017-b261-7d07a1cec448",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "ff6b354e-0f2d-4017-b261-7d07a1cec448",
-          "track_title": "Loved One",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
       "recording_id": "00f60c83-d735-4f61-bd5c-efdb05a419fe",
       "provenance": [
         {
@@ -4819,54 +4579,6 @@
               {
                 "schema_version": 1,
                 "text": "Tropicália legends unite for their first studio album in 35 years, which includes songwriting contributions from Jorge Ben and Tom",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
-      "recording_id": "1653b550-ce88-49e3-89b5-e0e57c954b45",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "1653b550-ce88-49e3-89b5-e0e57c954b45",
-          "track_title": "From Birth",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
                 "scope": "album",
                 "track_titles": []
               }
@@ -5762,54 +5474,6 @@
     },
     {
       "schema_version": 1,
-      "recording_id": "15de95e8-e1f8-40dc-b654-abc5eb35cd3e",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "15de95e8-e1f8-40dc-b654-abc5eb35cd3e",
-          "track_title": "The Unremarkable Child",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
       "recording_id": "906f79cf-f0df-4291-89df-e3030a84ae39",
       "provenance": [
         {
@@ -6656,54 +6320,6 @@
               {
                 "schema_version": 1,
                 "text": "Absorbing influences from the natural world and working with collaborators like Lido Pimienta, the Colombian group pushes its habitual electro-tropicalia",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
-      "recording_id": "fc0573c5-27a7-4305-861c-efa2dd225e23",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "fc0573c5-27a7-4305-861c-efa2dd225e23",
-          "track_title": "Ouija",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
                 "scope": "album",
                 "track_titles": []
               }
@@ -7571,54 +7187,6 @@
               {
                 "schema_version": 1,
                 "text": "I heard somewhere that a person's tastes change every seven years. This would explain the sudden appeal of mushrooms ...",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
-      "recording_id": "85b21f7c-1e77-4eb3-8773-0730a5b0aa33",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "85b21f7c-1e77-4eb3-8773-0730a5b0aa33",
-          "track_title": "Thermal",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
                 "scope": "album",
                 "track_titles": []
               }
@@ -8499,54 +8067,6 @@
     },
     {
       "schema_version": 1,
-      "recording_id": "c099d22e-9ac0-463f-a129-540c891bfaf1",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "c099d22e-9ac0-463f-a129-540c891bfaf1",
-          "track_title": "Before and Afterlife",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
       "recording_id": "0f08fc0f-6746-4090-8449-ca293d299b9b",
       "provenance": [
         {
@@ -9391,54 +8911,6 @@
               {
                 "schema_version": 1,
                 "text": "Sierra Leone musician Janka Nabay returns with another collection of joyous bubu sounds. His greatest theme remains unchanged: how bubu",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
-      "recording_id": "a1ec0249-e50a-4198-86fe-abf7644f0d68",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "a1ec0249-e50a-4198-86fe-abf7644f0d68",
-          "track_title": "Famine's Ghost",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
                 "scope": "album",
                 "track_titles": []
               }
@@ -10301,54 +9773,6 @@
               {
                 "schema_version": 1,
                 "text": "Absorbing influences from the natural world and working with collaborators like Lido Pimienta, the Colombian group pushes its habitual electro-tropicalia",
-                "scope": "album",
-                "track_titles": []
-              }
-            ]
-          },
-          "version": "studio",
-          "version_evidence": null
-        }
-      ]
-    },
-    {
-      "schema_version": 1,
-      "recording_id": "f0ff7d03-7c27-4bd6-a915-94f508fb622b",
-      "provenance": [
-        {
-          "schema_version": 1,
-          "recording_id": "f0ff7d03-7c27-4bd6-a915-94f508fb622b",
-          "track_title": "Assembly",
-          "genre": "Global / Jazz",
-          "review": {
-            "schema_version": 1,
-            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=16693",
-            "artist": "Arve Henriksen",
-            "album": "Cartography",
-            "published": "2009-08-25",
-            "edition_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-            "edition_date": "2008",
-            "country": "DE",
-            "track_titles": [
-              "Poverty and Its Opposite",
-              "Before and Afterlife",
-              "Migration",
-              "From Birth",
-              "Ouija",
-              "Recording Angel",
-              "Assembly",
-              "Loved One",
-              "The Unremarkable Child",
-              "Famine's Ghost",
-              "Thermal",
-              "Sorrow and Its Opposite"
-            ],
-            "resolution_note": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-            "passages": [
-              {
-                "schema_version": 1,
-                "text": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
                 "scope": "album",
                 "track_titles": []
               }
@@ -23970,6 +23394,570 @@
               {
                 "schema_version": 1,
                 "text": "Okkervil River keyboardist Jonathan Meiburg takes the reins on the latest record from this side project, resulting in the group's",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "f99862cc-685a-4e73-927d-ee01fbb8de42",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "f99862cc-685a-4e73-927d-ee01fbb8de42",
+          "track_title": "Salv Goes to Hollywood",
+          "genre": "Electronic",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=3554",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=3554",
+            "artist": "Sega Bodega",
+            "album": "Salvador",
+            "published": "2020-02-24",
+            "edition_id": "af1e27b9-8c60-49f4-9876-034944de3fdc",
+            "edition_date": "2020-07-31",
+            "country": "GB",
+            "track_titles": [
+              "2 Strong",
+              "Masochism",
+              "Raising Hell",
+              "U Got the Fever",
+              "Heaven Knows",
+              "Salv Goes to Hollywood",
+              "Knox (interlude)",
+              "Smell of the Rubber",
+              "U Suck",
+              "Calvin",
+              "Kuvasz in Snow"
+            ],
+            "resolution_note": "Review identifies the solo album Salvador; eleven-track original program closes with Kuvasz in Snow. Selected GB edition dated 2020-07-31 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "On his solo album, the London producer cloaks his self-doubt in deceptively danceable electronic beats that fuse elements of rap,",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "e02d36d3-e422-4e92-8c21-c8643408727c",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "e02d36d3-e422-4e92-8c21-c8643408727c",
+          "track_title": "not one not two",
+          "genre": "Experimental",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=2108",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=2108",
+            "artist": "Liila",
+            "album": "Soundness of Mind",
+            "published": "2021-06-29",
+            "edition_id": "ac75e4af-25bc-4e27-ad1d-ff39a9a6c045",
+            "edition_date": "2021-06-25",
+            "country": "XW",
+            "track_titles": [
+              "appa wú wéi",
+              "frozen islands",
+              "not one not two",
+              "nazīr",
+              "whale song for no one",
+              "osha",
+              "silent illuminating"
+            ],
+            "resolution_note": "Review identifies the meditative synthesizer album; seven-track original Bandcamp program, not a live or remix edition. Selected XW edition dated 2021-06-25 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "Informed by their study of Zen Buddhism, Danielle L. Davis and Steven Whiteley create spacious, playful synthesizer melodies that push",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "59ecb0a4-0d99-4e8d-9028-21d3a7f84930",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "59ecb0a4-0d99-4e8d-9028-21d3a7f84930",
+          "track_title": "Your Radio",
+          "genre": "Folk/Country",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=14817",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=14817",
+            "artist": "Little Scream",
+            "album": "The Golden Record",
+            "published": "2011-04-20",
+            "edition_id": "8433fd85-1114-4962-8391-bbdef7df5c68",
+            "edition_date": "2011-04-12",
+            "country": "US",
+            "track_titles": [
+              "The Lamb",
+              "Cannons",
+              "The Heron and the Fox",
+              "Your Radio",
+              "Black Cloud",
+              "Guyegaros",
+              "Boatman",
+              "People Is Place",
+              "Red Hunting Jacket",
+              "Hallowed"
+            ],
+            "resolution_note": "Review identifies the debut; ten-track program begins The Lamb and ends Hallowed. Selected US edition dated 2011-04-12 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "Montreal-based singer-songwriter Laurel Sprengelmeyer, recording with members of Arcade Fire and the National, steps out with an assured debut.",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "8bcb53ad-fd2a-4421-8b95-f949bcc4ca96",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "8bcb53ad-fd2a-4421-8b95-f949bcc4ca96",
+          "track_title": "Ya Bnayya",
+          "genre": "Global",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=6753",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=6753",
+            "artist": "Omar Souleyman",
+            "album": "To Syria, with Love",
+            "published": "2017-06-06",
+            "edition_id": "3d7eb2d9-948c-4bdb-9b69-1768c44e92a0",
+            "edition_date": "2017-06-02",
+            "country": "US",
+            "track_titles": [
+              "Ya Boul Habari",
+              "Ya Bnayya",
+              "Es Samra",
+              "Aenta Lhabbeytak",
+              "Khayen",
+              "Mawal",
+              "Chobi"
+            ],
+            "resolution_note": "Review identifies the Mad Decent studio release; seven-track original program from Ya Boul Habari to Chobi. Selected US edition dated 2017-06-02 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "The latest from Syria’s Omar Souleyman comes via the Mad Decent label, making him labelmates with the likes of Major",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "c511d81d-b7a7-4c9a-a491-a7566751512e",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "c511d81d-b7a7-4c9a-a491-a7566751512e",
+          "track_title": "Fløytelåt / The Flute",
+          "genre": "Jazz",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=1281",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=1281",
+            "artist": "Tord Gustavsen Trio",
+            "album": "Opening",
+            "published": "2022-04-21",
+            "edition_id": "2eb4b774-3ded-41e4-88a2-433855a59574",
+            "edition_date": "2022",
+            "country": "DE",
+            "track_titles": [
+              "The Circle",
+              "Findings / Visa Från Rättvik",
+              "Opening",
+              "The Longing",
+              "Shepherd Song",
+              "Helensburgh Tango",
+              "Re‐Opening",
+              "Findings II",
+              "Stream",
+              "Ritual",
+              "Fløytelåt / The Flute",
+              "Vær Sterk, Min Sjel"
+            ],
+            "resolution_note": "Review identifies the trio album Opening; twelve-track program includes the title track and Re-Opening. Selected DE edition dated 2022 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "The latest work from the Norwegian jazz pianist and composer draws inspiration from classical music and folk songs, but the",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "5ba33594-8c06-4a50-b8a9-d54c47c76726",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "5ba33594-8c06-4a50-b8a9-d54c47c76726",
+          "track_title": "Abandon All Life",
+          "genre": "Metal",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=11610",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=11610",
+            "artist": "Nails",
+            "album": "Abandon All Life",
+            "published": "2013-04-04",
+            "edition_id": "f2ed8752-3a26-4caf-a108-676f4f89c857",
+            "edition_date": "2013-03-28",
+            "country": "US",
+            "track_titles": [
+              "In Exodus",
+              "Tyrant",
+              "Absolute Control",
+              "God’s Cold Hands",
+              "Wide Open Wound",
+              "Abandon All Life",
+              "No Surrender",
+              "Pariah",
+              "Cry Wolf",
+              "Suum Cuique"
+            ],
+            "resolution_note": "Review describes short hardcore tracks; ten-track program includes Abandon All Life and ends Suum Cuique. Selected US edition dated 2013-03-28 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "Nails cram their brief but constantly shifting tracks with a chaotic, complex blend of hardcore punk, D-Beat, grindcore, powerviolence, and",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "2f131e38-5827-4912-90b7-886b14889ce8",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "2f131e38-5827-4912-90b7-886b14889ce8",
+          "track_title": "Matter of Time",
+          "genre": "Pop/R&B",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=6164",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=6164",
+            "artist": "Sharon Jones and the Dap‐Kings",
+            "album": "Soul of a Woman",
+            "published": "2017-11-24",
+            "edition_id": "01b85ef5-e4bc-4caf-a698-dabb30e9b7ee",
+            "edition_date": "2017-11-17",
+            "country": "US",
+            "track_titles": [
+              "Matter of Time",
+              "Sail On!",
+              "Just Give Me Your Time",
+              "Come and Be a Winner",
+              "Rumors",
+              "Pass Me By",
+              "Searching for a New Day",
+              "These Tears (No Longer For You)",
+              "When I Saw Your Face",
+              "Girl! (You Got To Forgive Him)",
+              "Call On God"
+            ],
+            "resolution_note": "Review identifies the final posthumous studio album; eleven tracks from Matter of Time to Call On God. Selected US edition dated 2017-11-17 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "On her final, posthumously released album, Jones alternates powerful ballads with the upbeat dance numbers that were staples of her",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "c25c3b4e-422c-4f33-bdcc-6f62adaa6cfc",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "c25c3b4e-422c-4f33-bdcc-6f62adaa6cfc",
+          "track_title": "Human Condition",
+          "genre": "Rap",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=7104",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=7104",
+            "artist": "Jonwayne",
+            "album": "Rap Album Two",
+            "published": "2017-02-27",
+            "edition_id": "17561c6b-0a37-4014-877a-db13b169b56d",
+            "edition_date": "2017-06-30",
+            "country": "US",
+            "track_titles": [
+              "TED Talk",
+              "LIVE from the Fuck You",
+              "Human Condition",
+              "Out of Sight",
+              "The Single",
+              "Paper",
+              "City Lights",
+              "Rainbow",
+              "Afraid of Us",
+              "Blue Green",
+              "Hills",
+              "These Words Are Everything"
+            ],
+            "resolution_note": "Review identifies Rap Album Two; twelve-track album program. LIVE from the Fuck You is the released song title, not a separate concert edition. Selected US edition dated 2017-06-30 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "Finally full of purpose, rapper Jonwayne navigates his own downward spiral, seeking the answer to his most important question: What",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "c86c13a8-af2b-4e11-86fd-ad8759cc58b6",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "c86c13a8-af2b-4e11-86fd-ad8759cc58b6",
+          "track_title": "Endless Night",
+          "genre": "Rock",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=15910",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=15910",
+            "artist": "Baby Dee",
+            "album": "A Book of Songs for Anne Marie",
+            "published": "2010-05-04",
+            "edition_id": "b2d1abce-7c22-4c2a-93f5-14832755f726",
+            "edition_date": "2010",
+            "country": "US",
+            "track_titles": [
+              "Overture",
+              "Love's Small Song",
+              "A Book of Songs for Anne Marie",
+              "Lilacs",
+              "Unheard of Hope",
+              "Black but Comely",
+              "And Anne Marie Does Love to Sing",
+              "Endless Night",
+              "Set Me as a Seal",
+              "As Morning Holds a Star",
+              "An Early Spring",
+              "Morning Fire"
+            ],
+            "resolution_note": "Review explicitly identifies the second Drag City LP; select its 2010 twelve-track program, not an earlier recording of the song collection. Selected US edition dated 2010 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "Drag City's other harpist/pianist releases her intriguing second LP, which should earn her notice equal to that of her contemporaries.",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "e4568641-c0b5-4e5b-b166-bd7420f254f4",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "e4568641-c0b5-4e5b-b166-bd7420f254f4",
+          "track_title": "Five Star Shamberg",
+          "genre": "Electronic",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=25650",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=25650",
+            "artist": "Solex",
+            "album": "Pick Up",
+            "published": "1999-09-14",
+            "edition_id": "948c0ce1-0e71-470e-8c3f-316d21b1e717",
+            "edition_date": "1999-09-14",
+            "country": "US",
+            "track_titles": [
+              "Pick Up",
+              "Randy Costanza",
+              "Dork at 12 O'Clock",
+              "That's What You Get With People Like That on Cruises Like These...",
+              "Oh Blimey!",
+              "The Burglars Are Coming!",
+              "Superfluity",
+              "Snappy & Cocky",
+              "Five Star Shamberg",
+              "Chris the Birthday Boy",
+              "Athens - Ohio",
+              "Escargot!",
+              "Another Tune Like 'Not Fade Away'",
+              "That'll Be $22.95"
+            ],
+            "resolution_note": "Original-year fourteen-track Pick Up program; no live/remix or bonus designation in this edition. Selected US edition dated 1999-09-14 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "The neighborhood record store offers a necessary crutch-- a place to run with terminally unlistenable discs\\n\\ which one can ...",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "b520d7dd-291c-4065-9aa9-2873a308cc43",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "b520d7dd-291c-4065-9aa9-2873a308cc43",
+          "track_title": "People Do It All the Time",
+          "genre": "Experimental",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=25646",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=25646",
+            "artist": "Stereolab",
+            "album": "Cobra and Phases Group Play Voltage in the Milky Night",
+            "published": "1999-09-21",
+            "edition_id": "cc718e39-9f0b-3c63-aa69-7ecd272ab0f7",
+            "edition_date": "1999",
+            "country": "US",
+            "track_titles": [
+              "Fuses",
+              "People Do It All the Time",
+              "The Free Design",
+              "Blips Drips and Strips",
+              "Italian Shoes Continuum",
+              "Infinity Girl",
+              "The Spiracles",
+              "Op Hop Detonation",
+              "Puncture in the Radax Permutation",
+              "Velvet Water",
+              "Blue Milk",
+              "Caleidoscopic Gaze",
+              "Strobo Acceleration",
+              "The Emergency Kisses",
+              "Come and Play in the Milky Night"
+            ],
+            "resolution_note": "Original 1999 fifteen-track album program including Blue Milk; excludes later expanded editions. Selected US edition dated 1999 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "loaded with gurgling farfisa, monotonous xylophone loops, chiming guitar stabs",
+                "scope": "album",
+                "track_titles": []
+              }
+            ]
+          },
+          "version": "studio",
+          "version_evidence": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recording_id": "4598e51e-6a8d-42ce-becc-bddc8a960baf",
+      "provenance": [
+        {
+          "schema_version": 1,
+          "recording_id": "4598e51e-6a8d-42ce-becc-bddc8a960baf",
+          "track_title": "Heaven",
+          "genre": "Folk/Country",
+          "review": {
+            "schema_version": 1,
+            "source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=1567",
+            "dataset_source": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv#sha256=589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4&row=1567",
+            "artist": "Grace Cummings",
+            "album": "Storm Queen",
+            "published": "2022-01-19",
+            "edition_id": "c37d504e-2016-4ee3-a4de-825fa47a97a0",
+            "edition_date": "2022-01-14",
+            "country": "US",
+            "track_titles": [
+              "Heaven",
+              "Always New Days Always",
+              "Dreams",
+              "Up in Flames",
+              "Freak",
+              "Here Is the Rose",
+              "Raglan",
+              "Two Little Birds",
+              "This Day in May",
+              "Storm Queen",
+              "Fly a Kite"
+            ],
+            "resolution_note": "Review identifies the self-produced second album; eleven-track Storm Queen program. Selected US edition dated 2022-01-14 as a representative program; the review does not establish a physical pressing.",
+            "passages": [
+              {
+                "schema_version": 1,
+                "text": "On her self-produced second album, the Melbourne folk singer embellishes her stark, bluesy songwriting with symphonic touches that occasionally get",
                 "scope": "album",
                 "track_titles": []
               }

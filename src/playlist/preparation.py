@@ -86,7 +86,7 @@ def _normal(value: str) -> str:
 
 
 def _artist(release: Json) -> str:
-    return "".join(c.get("name", "") + c.get("joinphrase", "") for c in release.get("artist-credit", []))
+    return "".join(c.get("name", "") + (c.get("joinphrase") or "") for c in release.get("artist-credit", []))
 
 
 def _escape(value: str) -> str:
@@ -114,6 +114,15 @@ def _validate_response(url: str, response: Json | None) -> None:
                 raise ValueError()
             if not all(isinstance(c["name"], str) for c in release["artist-credit"]):
                 raise ValueError()
+            for credit in release["artist-credit"]:
+                if credit.get("joinphrase") is not None and not isinstance(credit["joinphrase"], str):
+                    raise ValueError()
+            for field in ("disambiguation", "date", "country", "status"):
+                if release.get(field) is not None and not isinstance(release[field], str):
+                    raise ValueError()
+            if release.get("media") is not None:
+                if not isinstance(release["media"], list) or not all(isinstance(m, dict) for m in release["media"]):
+                    raise ValueError()
             if not search:
                 if release["id"] != url.split("/release/")[1].split("?")[0]:
                     raise ValueError()
@@ -190,10 +199,10 @@ def discover_editions(selection: Json, output: Path, *, get_json: GetJson | None
                            and r.get("status") == "Official"
                            and str(r.get("date", ""))[:4] == row["year_released"]
                            and r.get("country")
-                           and not any(word in r.get("disambiguation", "").casefold()
+                           and not any(word in (r.get("disambiguation") or "").casefold()
                                        for word in ("bonus", "deluxe", "expanded", "remaster", "anniversary"))]
                 matches.sort(key=lambda r: (r.get("country") != "US", r.get("country") != "GB",
-                                            not any(m.get("format") == "CD" for m in r.get("media", [])),
+                                            not any(m.get("format") == "CD" for m in (r.get("media") or [])),
                                             r.get("date", ""), r["id"]))
                 result["candidates"] = matches
                 if matches:

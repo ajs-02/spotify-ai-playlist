@@ -352,13 +352,6 @@
       "version": "studio"
     },
     {
-      "row_id": "06007284e4b00c5d41dd64c9d347c2e1d0e81b34369291d36347dcfae8763351",
-      "release_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-      "rationale": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-      "passage": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a",
-      "version": "studio"
-    },
-    {
       "row_id": "064b7fad2e7f63fad1c1ea81f6ef967454a89f68f47e3d733815145b6899e094",
       "release_id": "ed90ad06-4bcd-40c0-82f2-df203f13222a",
       "rationale": "Review identifies the new bubu collection; twelve-track Build Music program includes the title track and Sabanoh. Selected US edition dated 2017-03-24 as a representative program; the review does not establish a physical pressing.",
@@ -524,6 +517,7 @@
     "00e08a3d95eff913f2443cf19e219bf606ec7d55a39c3a7299b004d4c132bec5": "Review covers the 42-track live/studio compilation, but per-recording version classification requires a mixed-version decision; leave unresolved.",
     "018e3863e6fd6d07676c4188bb73887e7ebd61566881c566310131c05aee143a": "Seventeenth Moses track and exact program extent are not established in the inspected review excerpt; keep edition decision unresolved.",
     "00903fd1036a79e678ddcf72a74aa5204beaa4afce65cf4f5ec0b4575ea05c7e": "Proposed program includes The World's a Cup; whether the reviewed edition includes this track remains unresolved.",
-    "0350a2d160ec7e00bf54b9883bf68bd7743aaf57d7bf1298c13aafb29a7e1363": "Proposed edition adds a four-track demo/bonus CD not established by the review; a standard twelve-track edition needs separate verification."
+    "0350a2d160ec7e00bf54b9883bf68bd7743aaf57d7bf1298c13aafb29a7e1363": "Proposed edition adds a four-track demo/bonus CD not established by the review; a standard twelve-track edition needs separate verification.",
+    "06007284e4b00c5d41dd64c9d347c2e1d0e81b34369291d36347dcfae8763351": "The source review explicitly describes sessions both live and in-studio. Per-recording version provenance is unresolved; defer the entire Cartography edition before feature checks."
   }
 }

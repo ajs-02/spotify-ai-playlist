@@ -1,5 +1,10 @@
 # Issue #19 validation
 
+Update: issue #38 has supplied the independent candidate pool and frozen sample
+in `data/coverage/t4a/`. The input blocker recorded below is historical; see
+[candidate-preparation-validation.md](candidate-preparation-validation.md).
+The AcousticBrainz measurement itself remains to be run under #19.
+
 Validated on 2026-12-01 using the locked Python environment. Coverage tests use
 controlled MusicBrainz and AcousticBrainz responses and inspect the saved sample,
 report, and CLI outcomes. They do not claim live provider coverage.

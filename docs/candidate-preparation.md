@@ -1,7 +1,7 @@
 # Prepare the coverage candidate pool
 
 Issue #38 supplies the real, independent input for #19. The committed handoff is
-in `data/coverage/t4a/`: 806 unique recording IDs from 73 reviewed editions, plus
+in `data/coverage/t4a/`: 794 unique recording IDs from 72 reviewed editions, plus
 the frozen 500-recording sample. No AcousticBrainz or Spotify calls were made.
 
 ## Use the handoff
@@ -18,7 +18,7 @@ When performing #19, measure this existing freeze:
 uv run playlist measure-coverage --input data/coverage/t4a/sample.json --output artifacts/coverage
 ```
 
-Do not replace missing or ambiguous recordings after measurement. The 47 upstream
+Do not replace missing or ambiguous recordings after measurement. The 48 upstream
 reviews without approved editions remain in the preparation ledger; they are not
 part of the 500-recording denominator. Audio coverage has not yet been measured.
 
@@ -92,7 +92,7 @@ for any revised study.
 The committed bundle contains:
 
 - `candidates.json` and `sample.json`, accepted by the existing coverage commands.
-- `decisions.json`, with 73 approvals and 11 explicit deferrals.
+- `decisions.json`, with 72 approvals and 12 explicit deferrals.
 - `preparation.json`, accounting for all 120 selected reviews.
 - `selection-rows.json`, with source row numbers, row hashes, publication dates,
   artist/album metadata, selection settings, and dataset exclusion counts. This is

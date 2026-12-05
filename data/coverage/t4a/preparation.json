@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "selection_id": "8ce8d267643622f22994760f5efa1a178b9d913c210ca2324dc908dbf61e7004",
-  "decisions_sha256": "74b53f7058a9feb2ce2b52d6f51695b993531f8d2f8ad52b6e92897a19c434b5",
-  "candidate_pool_sha256": "671f4ad2a4701b13252469bba19fa18eaa506ab320c24a94d1cb1b84b94b957e",
-  "unique_recordings": 806,
-  "relationships": 806,
+  "decisions_sha256": "accfb03e15e971347539dc1d5a7f832c0f7b7c8d2ba333185e6437af895280e1",
+  "candidate_pool_sha256": "8abd2cb47081ead193d43da3b409f9e05cb34de8602018c4a02a1465e0df5740",
+  "unique_recordings": 794,
+  "relationships": 794,
   "states": {
-    "ambiguous": 31,
-    "approved": 73,
+    "ambiguous": 32,
+    "approved": 72,
     "missing": 16
   },
   "reviews": [
@@ -912,12 +912,9 @@
       "row_number": 16693,
       "artist": "Arve Henriksen",
       "album": "Cartography",
-      "state": "approved",
-      "reason": null,
-      "release_id": "a6003709-4b3f-4f76-abf4-0c28c875a808",
-      "recordings": 12,
-      "rationale": "Review identifies the ECM debut; twelve-track Cartography program includes Poverty and Its Opposite and Sorrow and Its Opposite. Selected DE edition dated 2008 as a representative program; the review does not establish a physical pressing.",
-      "passage": "The adventurous trumpet player, best known for his work with Supersilent and his solo records on Rune Grammofon, makes a"
+      "state": "ambiguous",
+      "reason": "The source review explicitly describes sessions both live and in-studio. Per-recording version provenance is unresolved; defer the entire Cartography edition before feature checks.",
+      "discovery_state": "needs_review"
     },
     {
       "row_id": "064b7fad2e7f63fad1c1ea81f6ef967454a89f68f47e3d733815145b6899e094",

@@ -177,3 +177,24 @@ def test_export_deduplicates_tracks_but_preserves_review_relationships_and_versi
     candidates = json.loads((tmp_path / "pool" / "candidates.json").read_text())["candidates"]
     assert all(c["version"] == "live" for c in candidates)
     assert len({c["review"]["source"] for c in candidates}) == 2
+
+
+def test_malformed_search_fields_can_recover_and_null_fields_are_supported(tmp_path):
+    source = tmp_path / "reviews.csv"
+    dataset(source)
+    selection = select_reviews(source, tmp_path / "selection.json", limit=1)
+    row = selection["reviews"][0]["row"]
+    release = {"id": str(UUID(int=10)), "title": row["album"], "date": "2020", "country": "US",
+               "status": "Official", "artist-credit": [{"name": row["artist"], "joinphrase": None}],
+               "media": [{"tracks": [{"title": "Song", "recording": {"id": str(UUID(int=99)), "title": "Song"}}]}]}
+    def bad(url):
+        return {"count": 1, "releases": [{**release, "disambiguation": 42}]}
+    first = discover_editions(selection, tmp_path / "discovery", get_json=bad)
+    assert first["reviews"][0]["state"] == "operational_failure"
+    requests = []
+    def recover(url):
+        requests.append(url)
+        return {"count": 1, "releases": [{**release, "disambiguation": None}]} if "query=" in url else release
+    second = discover_editions(selection, tmp_path / "discovery", get_json=recover)
+    assert len(requests) == 2
+    assert second["reviews"][0]["state"] == "needs_review"

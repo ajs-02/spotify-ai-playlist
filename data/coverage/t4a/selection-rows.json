@@ -1,0 +1,1458 @@
+{
+  "schema_version": 1,
+  "settings": {
+    "dataset_url": "https://huggingface.co/datasets/mattismegevand/pitchfork/resolve/main/reviews.csv",
+    "dataset_sha256": "589b4b9666290fc05c831acb4e16a03a08129572d5c48317a95fda42d8098eb4",
+    "method": "contemporary-genre-decade-round-robin-v1",
+    "limit": 120
+  },
+  "excluded": {
+    "after_cutoff": 546,
+    "outside_contemporary_frame": 500,
+    "prior_development_album": 1,
+    "incomplete_metadata": 3
+  },
+  "selection_id": "8ce8d267643622f22994760f5efa1a178b9d913c210ca2324dc908dbf61e7004",
+  "reviews": [
+    {
+      "row_number": 25698,
+      "row_id": "07175429f929b6cdb167aba3134dd67d640bc0fcf5b47d2b20b2a3f0aac8093b",
+      "published": "1999-03-09",
+      "row": {
+        "artist": "Cornelius",
+        "album": "FM (Fantasma reMixes)",
+        "year_released": "1999",
+        "genre": "Electronic",
+        "reviewed": "March 9, 1999"
+      }
+    },
+    {
+      "row_number": 25279,
+      "row_id": "0006b28b8f4cf238d668e4975d01e4ddb897de4ccc990e018edf18b268cc0898",
+      "published": "2001-09-17",
+      "row": {
+        "artist": "Schlammpeitziger",
+        "album": "Collected Simplesongs of My Temporary Past",
+        "year_released": "2001",
+        "genre": "Electronic",
+        "reviewed": "September 17, 2001"
+      }
+    },
+    {
+      "row_number": 5588,
+      "row_id": "0019e83c6ddb441be06f260af61c9bf493308506aa411b0b18d7cf10053cab65",
+      "published": "2018-05-23",
+      "row": {
+        "artist": "Surgeon",
+        "album": "Luminosity Device",
+        "year_released": "2018",
+        "genre": "Electronic",
+        "reviewed": "May 23, 2018"
+      }
+    },
+    {
+      "row_number": 805,
+      "row_id": "00799355e732bda28acd3df61a57c30afabfaeb7096c917b30c606ade613b5a0",
+      "published": "2022-09-22",
+      "row": {
+        "artist": "death’s dynamic shroud",
+        "album": "Darklife",
+        "year_released": "2022",
+        "genre": "Electronic",
+        "reviewed": "September 22, 2022"
+      }
+    },
+    {
+      "row_number": 25638,
+      "row_id": "27bd0fbd264caa2fae04d9716c3e62af397fe01a9b6c59e5dbddcd960333f7ed",
+      "published": "1999-10-05",
+      "row": {
+        "artist": "The Wedding Present",
+        "album": "Singles 1995-1997",
+        "year_released": "1999",
+        "genre": "Experimental / Rock",
+        "reviewed": "October 5, 1999"
+      }
+    },
+    {
+      "row_number": 23865,
+      "row_id": "00a97718a9a90ab2ac2da27d0eef651afacaa4e28aa636a34d21b545e4a8b607",
+      "published": "2003-03-30",
+      "row": {
+        "artist": "Eric Idle",
+        "album": "The Rutland Isles",
+        "year_released": "2003",
+        "genre": "Experimental",
+        "reviewed": "March 30, 2003"
+      }
+    },
+    {
+      "row_number": 8943,
+      "row_id": "00388a1ace9f11a9b171d5e8b301db2c14d68bef8a0e71c3f69a0b7d1204abd9",
+      "published": "2015-08-03",
+      "row": {
+        "artist": "Mike Cooper",
+        "album": "Fratello Mare",
+        "year_released": "2015",
+        "genre": "Experimental",
+        "reviewed": "August 3, 2015"
+      }
+    },
+    {
+      "row_number": 774,
+      "row_id": "000a3b31b520057d401da530d067a36e732c13e6c58a83989a8f72ef81374e3b",
+      "published": "2022-10-03",
+      "row": {
+        "artist": "Caroline Shaw",
+        "album": "Evergreen",
+        "year_released": "2022",
+        "genre": "Experimental",
+        "reviewed": "October 3, 2022"
+      }
+    },
+    {
+      "row_number": 25641,
+      "row_id": "9fc9faa06f56b88a6b69323fbb3a93d3e059841217c8b299362158b8fcb5c943",
+      "published": "1999-09-30",
+      "row": {
+        "artist": "Bonnie “Prince” Billy",
+        "album": "I See a Darkness",
+        "year_released": "1999",
+        "genre": "Folk/Country",
+        "reviewed": "September 30, 1999"
+      }
+    },
+    {
+      "row_number": 24317,
+      "row_id": "00f357281e46b3da73ce2079e1047e6230aa0130c6a2090723e307cba8a6b196",
+      "published": "2002-09-26",
+      "row": {
+        "artist": "Catherine Irwin",
+        "album": "Cut Yourself a Switch",
+        "year_released": "2002",
+        "genre": "Folk/Country",
+        "reviewed": "September 26, 2002"
+      }
+    },
+    {
+      "row_number": 14817,
+      "row_id": "0035687cdf0ab5af60a428ce2b44cb14cc4f2f3bf238984b656fa91b621b7638",
+      "published": "2011-04-20",
+      "row": {
+        "artist": "Little Scream",
+        "album": "The Golden Record",
+        "year_released": "2011",
+        "genre": "Folk/Country",
+        "reviewed": "April 20, 2011"
+      }
+    },
+    {
+      "row_number": 3281,
+      "row_id": "041b8e45f2d7761bee4be27381e0a6440c556b6bf76f62bc4bcba4b238d6044c",
+      "published": "2020-05-14",
+      "row": {
+        "artist": "Jason Isbell and the 400 Unit",
+        "album": "Reunions",
+        "year_released": "2020",
+        "genre": "Folk/Country",
+        "reviewed": "May 14, 2020"
+      }
+    },
+    {
+      "row_number": 25673,
+      "row_id": "5e0c7796396efaa0e0b3fdd584902ae87f2293ebe7ffda0ca358b0e52c874cda",
+      "published": "1999-06-01",
+      "row": {
+        "artist": "Caetano Veloso",
+        "album": "Livro",
+        "year_released": "1999",
+        "genre": "Global",
+        "reviewed": "June 1, 1999"
+      }
+    },
+    {
+      "row_number": 24329,
+      "row_id": "0311cb38dc2d04245ce5101e708452b35c5118211789ddc2656fcb34b8d17745",
+      "published": "2002-09-23",
+      "row": {
+        "artist": "King Kong",
+        "album": "The Big Bang",
+        "year_released": "2002",
+        "genre": "Global",
+        "reviewed": "September 23, 2002"
+      }
+    },
+    {
+      "row_number": 10890,
+      "row_id": "02daac72d9cc60ded0c1d28712f23a1ac8f7ba049f6223028ca6f3befdb54626",
+      "published": "2013-11-05",
+      "row": {
+        "artist": "M.I.A.",
+        "album": "Matangi",
+        "year_released": "2013",
+        "genre": "Global / Pop/R&B",
+        "reviewed": "November 5, 2013"
+      }
+    },
+    {
+      "row_number": 1869,
+      "row_id": "00507abedc931ae86784304fbfe8c3c179089c89c13250a4ed95ca3cc38c92ce",
+      "published": "2021-09-18",
+      "row": {
+        "artist": "Bomba Estéreo",
+        "album": "Deja",
+        "year_released": "2021",
+        "genre": "Global",
+        "reviewed": "September 18, 2021"
+      }
+    },
+    {
+      "row_number": 25669,
+      "row_id": "bf2429df743cb57fccd7977ae04f322c06f6b7f94077c91b15d43e97de7f8013",
+      "published": "1999-06-08",
+      "row": {
+        "artist": "Gregg Bendian",
+        "album": "Interstellar Space Revisited: The Music of John Coltrane",
+        "year_released": "1999",
+        "genre": "Jazz / Experimental",
+        "reviewed": "June 8, 1999"
+      }
+    },
+    {
+      "row_number": 18497,
+      "row_id": "01720708eae3d679e5af76f942108cc8e4e94b051dd9b405a6d17b5d150a9e2d",
+      "published": "2008-01-25",
+      "row": {
+        "artist": "Zs",
+        "album": "Arms",
+        "year_released": "2007",
+        "genre": "Jazz",
+        "reviewed": "January 25, 2008"
+      }
+    },
+    {
+      "row_number": 6094,
+      "row_id": "023ad7a581a4630cb53b075a2bf4904d648bcf21c016a474965df8707d3fe631",
+      "published": "2017-12-18",
+      "row": {
+        "artist": "Tom Rogerson",
+        "album": "Finding Shore",
+        "year_released": "2017",
+        "genre": "Jazz / Electronic",
+        "reviewed": "December 18, 2017"
+      }
+    },
+    {
+      "row_number": 1281,
+      "row_id": "0335340b8f793d488c6346e884aa55945a9e17a1b9c3c824b5274f5df1e6d7b1",
+      "published": "2022-04-21",
+      "row": {
+        "artist": "Tord Gustavsen Trio",
+        "album": "Opening",
+        "year_released": "2022",
+        "genre": "Jazz",
+        "reviewed": "April 21, 2022"
+      }
+    },
+    {
+      "row_number": 25691,
+      "row_id": "044083e30196ca7fa7528509979362f925f45a75686cc8fe19b6f12249f475d2",
+      "published": "1999-03-30",
+      "row": {
+        "artist": "Ghost",
+        "album": "Snuffbox Immanence",
+        "year_released": "1999",
+        "genre": "Metal",
+        "reviewed": "March 30, 1999"
+      }
+    },
+    {
+      "row_number": 19633,
+      "row_id": "015084de9f6f99de0c8a749a7fb05cbdba2800d08bc253a0881c63e7099c9ad2",
+      "published": "2007-02-09",
+      "row": {
+        "artist": "Young Widows",
+        "album": "Settle Down City",
+        "year_released": "2006",
+        "genre": "Metal",
+        "reviewed": "February 9, 2007"
+      }
+    },
+    {
+      "row_number": 11610,
+      "row_id": "01b637bab9c73bc9371826bae4e1c073a35e219aee5378d90a1e9e5450e7e3e1",
+      "published": "2013-04-04",
+      "row": {
+        "artist": "Nails",
+        "album": "Abandon All Life",
+        "year_released": "2013",
+        "genre": "Metal",
+        "reviewed": "April 4, 2013"
+      }
+    },
+    {
+      "row_number": 3559,
+      "row_id": "05db81557daedc1301e82db39c07b23623a80043b43b7a5bb1cabd60c2652f05",
+      "published": "2020-02-22",
+      "row": {
+        "artist": "Loathe",
+        "album": "I Let It In and It Took Everything",
+        "year_released": "2020",
+        "genre": "Metal",
+        "reviewed": "February 22, 2020"
+      }
+    },
+    {
+      "row_number": 25629,
+      "row_id": "f3cf22998fd9183285135cf51875bffdde34c87cd626af7e5f7dec36ee3ebda6",
+      "published": "1999-10-19",
+      "row": {
+        "artist": "Ken Vandermark's Joe Harriott Project",
+        "album": "Straight Lines",
+        "year_released": "1999",
+        "genre": "N/A",
+        "reviewed": "October 19, 1999"
+      }
+    },
+    {
+      "row_number": 22768,
+      "row_id": "007a71c901255debf45daf325584c1e90b1ea79e24b1f8f5e51421f2eb573a19",
+      "published": "2004-04-21",
+      "row": {
+        "artist": "Bigger Lovers",
+        "album": "This Affair Never Happened... And Here Are Eleven Songs About It",
+        "year_released": "2004",
+        "genre": "N/A",
+        "reviewed": "April 21, 2004"
+      }
+    },
+    {
+      "row_number": 12473,
+      "row_id": "0020feaa5894b63179ec2ace638e249ae27cf5e03aa1afaf4ab749f21f72a5ff",
+      "published": "2012-06-27",
+      "row": {
+        "artist": "Ides of Gemini",
+        "album": "Constantinople",
+        "year_released": "2012",
+        "genre": "N/A",
+        "reviewed": "June 27, 2012"
+      }
+    },
+    {
+      "row_number": 2675,
+      "row_id": "02cd503fb8750652bbbeddb364444554e47c00ec3ff229f533d7984ad3767a0d",
+      "published": "2020-11-28",
+      "row": {
+        "artist": "The Jimi Hendrix Experience",
+        "album": "Live in Maui",
+        "year_released": "2020",
+        "genre": "N/A",
+        "reviewed": "November 28, 2020"
+      }
+    },
+    {
+      "row_number": 25661,
+      "row_id": "02b0fc023c229fe1c62ad39e57a936b4f4265b65fb1d91d2ebe5ed4ca0c6703e",
+      "published": "1999-07-06",
+      "row": {
+        "artist": "Black Box Recorder",
+        "album": "England Made Me",
+        "year_released": "1998",
+        "genre": "Pop/R&B",
+        "reviewed": "July 6, 1999"
+      }
+    },
+    {
+      "row_number": 25375,
+      "row_id": "004fc74ac13dcd3405e8d0199a4cbb89881eed39e405a8311de593b6ae95a724",
+      "published": "2001-03-31",
+      "row": {
+        "artist": "Ladytron",
+        "album": "604",
+        "year_released": "2001",
+        "genre": "Pop/R&B",
+        "reviewed": "March 31, 2001"
+      }
+    },
+    {
+      "row_number": 6164,
+      "row_id": "000db03086d79598ffb2f2562009b57e0d0554adad1b2c9cf395a8875e6db5a4",
+      "published": "2017-11-24",
+      "row": {
+        "artist": "Sharon Jones and the Dap-Kings",
+        "album": "Soul of a Woman",
+        "year_released": "2017",
+        "genre": "Pop/R&B",
+        "reviewed": "November 24, 2017"
+      }
+    },
+    {
+      "row_number": 1195,
+      "row_id": "005b315a4f792328cc1a9027b0d35eefd15778caca528427b7a4f6e1a0f82c6a",
+      "published": "2022-05-18",
+      "row": {
+        "artist": "Ogi",
+        "album": "Monologues EP",
+        "year_released": "2022",
+        "genre": "Pop/R&B",
+        "reviewed": "May 18, 2022"
+      }
+    },
+    {
+      "row_number": 25607,
+      "row_id": "4be69702dd1d85eb859cdda50bb621dc185fc436c64e57fa833712a8ec90de4a",
+      "published": "2000-01-31",
+      "row": {
+        "artist": "The Roots",
+        "album": "The Roots Come Alive",
+        "year_released": "1999",
+        "genre": "Rap",
+        "reviewed": "January 31, 2000"
+      }
+    },
+    {
+      "row_number": 21125,
+      "row_id": "00314763caec0c1cc0d968aa7ae37189ebaf2b8d2e33e5535cb3933c7f719f74",
+      "published": "2005-10-10",
+      "row": {
+        "artist": "WHY?",
+        "album": "Elephant Eyelash",
+        "year_released": "2005",
+        "genre": "Rap / Rock",
+        "reviewed": "October 10, 2005"
+      }
+    },
+    {
+      "row_number": 7104,
+      "row_id": "00974db64127499ba6997642e387ff6c6c010ac9cf2e6d29f405ef367bf63957",
+      "published": "2017-02-27",
+      "row": {
+        "artist": "Jonwayne",
+        "album": "Rap Album Two",
+        "year_released": "2017",
+        "genre": "Rap",
+        "reviewed": "February 27, 2017"
+      }
+    },
+    {
+      "row_number": 854,
+      "row_id": "0008f2462b98ba2a481a26d87b48f4d105e426a3f18624924a39fe837405a420",
+      "published": "2022-09-07",
+      "row": {
+        "artist": "Meyhem Lauren",
+        "album": "Black Vladimir",
+        "year_released": "2022",
+        "genre": "Rap",
+        "reviewed": "September 7, 2022"
+      }
+    },
+    {
+      "row_number": 25624,
+      "row_id": "038e3b3345db438c82772b1e578081c54ef92cbeada50f96871cdf0d95d892aa",
+      "published": "1999-11-02",
+      "row": {
+        "artist": "Unrest",
+        "album": "Kustom Karnal Blackxploitation",
+        "year_released": "1999",
+        "genre": "Rock",
+        "reviewed": "November 2, 1999"
+      }
+    },
+    {
+      "row_number": 20481,
+      "row_id": "0005899c880b1b7bb45cf9e85a0a7670d4056678a704980d40cbe3b24608d322",
+      "published": "2006-05-09",
+      "row": {
+        "artist": "Shearwater",
+        "album": "Palo Santo",
+        "year_released": "2006",
+        "genre": "Rock",
+        "reviewed": "May 9, 2006"
+      }
+    },
+    {
+      "row_number": 9564,
+      "row_id": "0006fdf5ff8a41b6a77a1bea4bd9c803cb43e405336a1b12b9b809b379f69355",
+      "published": "2015-01-30",
+      "row": {
+        "artist": "Jack Name",
+        "album": "Weird Moons",
+        "year_released": "2015",
+        "genre": "Rock",
+        "reviewed": "January 30, 2015"
+      }
+    },
+    {
+      "row_number": 3032,
+      "row_id": "00005bfc89578e4a676a4d9f389a671c6c34fd3e9e81566e05e62a9597c2d329",
+      "published": "2020-08-03",
+      "row": {
+        "artist": "Wye Oak",
+        "album": "No Horizon EP",
+        "year_released": "2020",
+        "genre": "Rock",
+        "reviewed": "August 3, 2020"
+      }
+    },
+    {
+      "row_number": 25654,
+      "row_id": "0822061a14411ca9f09b73ca382048e3dff4e8f2205d4ce1e0aa2fb9b712b0b2",
+      "published": "1999-08-31",
+      "row": {
+        "artist": "Leftfield",
+        "album": "Rhythm and Stealth",
+        "year_released": "1999",
+        "genre": "Electronic",
+        "reviewed": "August 31, 1999"
+      }
+    },
+    {
+      "row_number": 17774,
+      "row_id": "0041a8e3fe7587ef16e026108a1d170ce2a335670a14830f2e0be8454a4f0039",
+      "published": "2008-09-04",
+      "row": {
+        "artist": "The Chemical Brothers",
+        "album": "Brotherhood",
+        "year_released": "2008",
+        "genre": "Electronic",
+        "reviewed": "September 4, 2008"
+      }
+    },
+    {
+      "row_number": 11989,
+      "row_id": "002fbb5225e204c393aed0b56802c98900d3152bfd70f53a463930808c77a5f1",
+      "published": "2012-11-29",
+      "row": {
+        "artist": "Nadja",
+        "album": "Dagdrøm",
+        "year_released": "2012",
+        "genre": "Electronic / Metal / Rock",
+        "reviewed": "November 29, 2012"
+      }
+    },
+    {
+      "row_number": 1924,
+      "row_id": "00d1d69d06762d1144caca8fb0dc9c5d0376db10b1b4363f2b81166ece0f0ae9",
+      "published": "2021-08-28",
+      "row": {
+        "artist": "Supergrass",
+        "album": "In It for the Money (Remastered Expanded Edition)",
+        "year_released": "2021",
+        "genre": "Electronic / Rock",
+        "reviewed": "August 28, 2021"
+      }
+    },
+    {
+      "row_number": 25621,
+      "row_id": "4191880883a57c8a51a398f76e51a0ffe50306e494071b2dfa348d598621edc4",
+      "published": "1999-11-30",
+      "row": {
+        "artist": "Ui",
+        "album": "The Iron Apple EP",
+        "year_released": "1999",
+        "genre": "Experimental / Rock",
+        "reviewed": "November 30, 1999"
+      }
+    },
+    {
+      "row_number": 22471,
+      "row_id": "00c918141c70adca6df856f3101a71f1f1df3233cb1d2d10c8923d97532d0e98",
+      "published": "2004-08-03",
+      "row": {
+        "artist": "Rogue Wave",
+        "album": "Out of the Shadow",
+        "year_released": "2004",
+        "genre": "Experimental / Rock",
+        "reviewed": "August 3, 2004"
+      }
+    },
+    {
+      "row_number": 10052,
+      "row_id": "0040cc5019906a70bbcdfd222d926485ea26be9be73435498529ca38df9983c9",
+      "published": "2014-07-31",
+      "row": {
+        "artist": "Puce Mary",
+        "album": "Persona",
+        "year_released": "2014",
+        "genre": "Experimental",
+        "reviewed": "July 31, 2014"
+      }
+    },
+    {
+      "row_number": 2108,
+      "row_id": "001e0d718deef89e98dd148df12dfb88904e46da18056b75d758d7d38ac1fafa",
+      "published": "2021-06-29",
+      "row": {
+        "artist": "Liila",
+        "album": "Soundness of Mind",
+        "year_released": "2021",
+        "genre": "Experimental",
+        "reviewed": "June 29, 2021"
+      }
+    },
+    {
+      "row_number": 17698,
+      "row_id": "015c6f4c907b1867b1ae2c812a531db5609573fa4cf1bcfb611ecb83d9451c87",
+      "published": "2008-09-25",
+      "row": {
+        "artist": "Angela Desveaux",
+        "album": "The Mighty Ship",
+        "year_released": "2008",
+        "genre": "Folk/Country",
+        "reviewed": "September 25, 2008"
+      }
+    },
+    {
+      "row_number": 7450,
+      "row_id": "00bf8c4b1d82d768d58cf9928ce4060bd873dc5811e4339912771c1dd4042750",
+      "published": "2016-11-08",
+      "row": {
+        "artist": "Shirley Collins",
+        "album": "Lodestar",
+        "year_released": "2016",
+        "genre": "Folk/Country",
+        "reviewed": "November 8, 2016"
+      }
+    },
+    {
+      "row_number": 961,
+      "row_id": "0470bb615c5bae83d6bd392084af2f1ca829be04f12ea4c84917574883cf5d25",
+      "published": "2022-08-03",
+      "row": {
+        "artist": "Amanda Shires",
+        "album": "Take It Like a Man",
+        "year_released": "2022",
+        "genre": "Folk/Country",
+        "reviewed": "August 3, 2022"
+      }
+    },
+    {
+      "row_number": 16663,
+      "row_id": "049775edf48125268d2dfa655c4b1932b973d8d448de8906c9d90be524554f57",
+      "published": "2009-09-02",
+      "row": {
+        "artist": "Os Mutantes",
+        "album": "Haih or Amortecedor",
+        "year_released": "2009",
+        "genre": "Global",
+        "reviewed": "September 2, 2009"
+      }
+    },
+    {
+      "row_number": 6753,
+      "row_id": "056688720d43e3db9d8da99c123442dabf04ce53ef4f37251160feec0b7bfdcc",
+      "published": "2017-06-06",
+      "row": {
+        "artist": "Omar Souleyman",
+        "album": "To Syria, With Love",
+        "year_released": "2017",
+        "genre": "Global",
+        "reviewed": "June 6, 2017"
+      }
+    },
+    {
+      "row_number": 2930,
+      "row_id": "28b245d7a82364593ab25cd95010da766594eb645b187eada01a72d89afa1eaa",
+      "published": "2020-09-03",
+      "row": {
+        "artist": "Toots and the Maytals",
+        "album": "Got to Be Tough",
+        "year_released": "2020",
+        "genre": "Global / Rock",
+        "reviewed": "September 3, 2020"
+      }
+    },
+    {
+      "row_number": 20111,
+      "row_id": "039ca38419280f2fa96442e273821a163662a172dc2798432933d333b3cb87db",
+      "published": "2006-09-07",
+      "row": {
+        "artist": "The Life Force Trio",
+        "album": "Living Room",
+        "year_released": "2006",
+        "genre": "Jazz",
+        "reviewed": "September 7, 2006"
+      }
+    },
+    {
+      "row_number": 3974,
+      "row_id": "0332154e5b3d420fa182bf17526722e941c3aab9d4d0c264439683b7c6a86bbf",
+      "published": "2019-10-02",
+      "row": {
+        "artist": "Tyshawn Sorey",
+        "album": "The Adornment of Time",
+        "year_released": "2019",
+        "genre": "Jazz",
+        "reviewed": "October 2, 2019"
+      }
+    },
+    {
+      "row_number": 730,
+      "row_id": "0600b960409d29a9ea428ff7d2c0139d950771a8a96c13d90d9236d997e86dd9",
+      "published": "2022-10-14",
+      "row": {
+        "artist": "Sam Gendel",
+        "album": "Blueblue",
+        "year_released": "2022",
+        "genre": "Jazz",
+        "reviewed": "October 14, 2022"
+      }
+    },
+    {
+      "row_number": 25695,
+      "row_id": "68ed12c66320acc6b47bdaf953b131f0e9a87e43fd85656c1637582c18169f5a",
+      "published": "1999-03-23",
+      "row": {
+        "artist": "Trans Am",
+        "album": "Futureworld",
+        "year_released": "1999",
+        "genre": "Metal / Rock",
+        "reviewed": "March 23, 1999"
+      }
+    },
+    {
+      "row_number": 23839,
+      "row_id": "027492b052f04c3e272ac4d17b5e7587310ec00a3d715c06f6c0a30411defdd3",
+      "published": "2003-04-07",
+      "row": {
+        "artist": "Dredg",
+        "album": "El Cielo",
+        "year_released": "2002",
+        "genre": "Metal / Rock",
+        "reviewed": "April 7, 2003"
+      }
+    },
+    {
+      "row_number": 7632,
+      "row_id": "02176360bea62646455cfcfcd7b10653a0bdcf5bed2ea191f60cdb06b91f308c",
+      "published": "2016-09-19",
+      "row": {
+        "artist": "Sumerlands",
+        "album": "Sumerlands",
+        "year_released": "2016",
+        "genre": "Metal",
+        "reviewed": "September 19, 2016"
+      }
+    },
+    {
+      "row_number": 3021,
+      "row_id": "089cec675be8b487164c6225e8d2dd22797f933c3175b147b9baaefc4c57ba20",
+      "published": "2020-08-06",
+      "row": {
+        "artist": "Gulch",
+        "album": "Impenetrable Cerebral Fortress",
+        "year_released": "2020",
+        "genre": "Metal",
+        "reviewed": "August 6, 2020"
+      }
+    },
+    {
+      "row_number": 25280,
+      "row_id": "00839b0ac65715bfae3e5bf4bbfbe18dd54f88b7baea500cf34623c193fec153",
+      "published": "2001-09-17",
+      "row": {
+        "artist": "Bionaut",
+        "album": "Lubricate Your Living-Room",
+        "year_released": "2001",
+        "genre": "N/A",
+        "reviewed": "September 17, 2001"
+      }
+    },
+    {
+      "row_number": 13988,
+      "row_id": "00221e2543d17333b6622bd99c49f9e7b4384a98249bb4f2af4d99a21c4fd0e2",
+      "published": "2012-01-23",
+      "row": {
+        "artist": "Hubble",
+        "album": "Hubble Drums",
+        "year_released": "2011",
+        "genre": "N/A",
+        "reviewed": "January 23, 2012"
+      }
+    },
+    {
+      "row_number": 1331,
+      "row_id": "032d1bdea69a6447afc22bc56c3e5c31a785d9661706aad741bff38711d874c7",
+      "published": "2022-04-06",
+      "row": {
+        "artist": "Julmud",
+        "album": "Tuqoos",
+        "year_released": "2022",
+        "genre": "N/A",
+        "reviewed": "April 6, 2022"
+      }
+    },
+    {
+      "row_number": 20573,
+      "row_id": "0107ce65981ba6cfe3330ce4262c72adc37a492f0ea9f87e8a94ab882a97fdb0",
+      "published": "2006-04-11",
+      "row": {
+        "artist": "Bubba Sparxxx",
+        "album": "The Charm",
+        "year_released": "2006",
+        "genre": "Pop/R&B / Rap",
+        "reviewed": "April 11, 2006"
+      }
+    },
+    {
+      "row_number": 11043,
+      "row_id": "0070cd6bb2e59f64fac6ba54dc07f4295c240d71a493bfa881a2f74b66d9fcc6",
+      "published": "2013-09-20",
+      "row": {
+        "artist": "G-Dragon",
+        "album": "Coup d'Etat",
+        "year_released": "2013",
+        "genre": "Pop/R&B",
+        "reviewed": "September 20, 2013"
+      }
+    },
+    {
+      "row_number": 1245,
+      "row_id": "005d4461d4509e653deff303866c6318b9d6b6a9c692aa55c37d39d3bee8bc17",
+      "published": "2022-05-02",
+      "row": {
+        "artist": "Let’s Eat Grandma",
+        "album": "Two Ribbons",
+        "year_released": "2022",
+        "genre": "Pop/R&B",
+        "reviewed": "May 2, 2022"
+      }
+    },
+    {
+      "row_number": 25630,
+      "row_id": "f3e4d5de46a6597f1377de625258cbff30395bc03a79cff1feb4922dcdae4ba7",
+      "published": "1999-10-12",
+      "row": {
+        "artist": "Mos Def",
+        "album": "Black on Both Sides",
+        "year_released": "1999",
+        "genre": "Rap",
+        "reviewed": "October 12, 1999"
+      }
+    },
+    {
+      "row_number": 17678,
+      "row_id": "0036728fd69da5aeb43e9d5cadd2b433a83f48b1569126d26eba777c989b0a07",
+      "published": "2008-10-02",
+      "row": {
+        "artist": "T.I.",
+        "album": "Paper Trail",
+        "year_released": "2008",
+        "genre": "Rap",
+        "reviewed": "October 2, 2008"
+      }
+    },
+    {
+      "row_number": 5309,
+      "row_id": "00bc3dd4b169bcd7d3bc737969c8241d87657f7cc91036baa09fe593d9019756",
+      "published": "2018-08-13",
+      "row": {
+        "artist": "OMB Peezy",
+        "album": "Loyalty Over Love",
+        "year_released": "2018",
+        "genre": "Rap",
+        "reviewed": "August 13, 2018"
+      }
+    },
+    {
+      "row_number": 2471,
+      "row_id": "001800627f729043f81560f24f1d1138b26a1c4a13b140b07449fddb8e0edd6f",
+      "published": "2021-03-01",
+      "row": {
+        "artist": "Rx Papi",
+        "album": "100 Miles and Walk’in",
+        "year_released": "2021",
+        "genre": "Rap",
+        "reviewed": "March 1, 2021"
+      }
+    },
+    {
+      "row_number": 25696,
+      "row_id": "071c0f1cb324b1b327cfd79049666680a05e910844625676a5f9a86e4aee05c2",
+      "published": "1999-03-15",
+      "row": {
+        "artist": "Songs: Ohia",
+        "album": "Axxess and Ace",
+        "year_released": "1999",
+        "genre": "Rock",
+        "reviewed": "March 15, 1999"
+      }
+    },
+    {
+      "row_number": 16888,
+      "row_id": "001f421698efdd2e73dfc67bb79e82ff14d55ccee637fb361110bb722f1a2f6c",
+      "published": "2009-06-19",
+      "row": {
+        "artist": "Speck Mountain",
+        "album": "Some Sweet Relief",
+        "year_released": "2009",
+        "genre": "Rock",
+        "reviewed": "June 19, 2009"
+      }
+    },
+    {
+      "row_number": 15860,
+      "row_id": "0016d989db5482efc9e8d71ffc07bd4d1079e92b55b338bf91bbb8260daeb4ed",
+      "published": "2010-05-18",
+      "row": {
+        "artist": "Woven Bones",
+        "album": "In and Out and Back Again",
+        "year_released": "2010",
+        "genre": "Rock",
+        "reviewed": "May 18, 2010"
+      }
+    },
+    {
+      "row_number": 2402,
+      "row_id": "003336ab8fcecc9089cca10e2224047321385d95a8c2eefe25cd8b8ae1cd4fc8",
+      "published": "2021-03-23",
+      "row": {
+        "artist": "Show Me the Body",
+        "album": "Survive EP",
+        "year_released": "2021",
+        "genre": "Rock",
+        "reviewed": "March 23, 2021"
+      }
+    },
+    {
+      "row_number": 25650,
+      "row_id": "1f4193c620f4ae2e5612fa9ef60566b8ef92e85173bc1f4f0aa68d5508f66853",
+      "published": "1999-09-14",
+      "row": {
+        "artist": "Solex",
+        "album": "Pick Up",
+        "year_released": "1999",
+        "genre": "Electronic",
+        "reviewed": "September 14, 1999"
+      }
+    },
+    {
+      "row_number": 21423,
+      "row_id": "007d1a713ffca90ac267fa56ebb7f5be4ec2609de10cea99bd025876144b72d6",
+      "published": "2005-07-10",
+      "row": {
+        "artist": "Auburn Lull",
+        "album": "Regions Less Parallel: Early Works & Rarities MCMXCVI-MMIV",
+        "year_released": "2005",
+        "genre": "Electronic / Rock",
+        "reviewed": "July 10, 2005"
+      }
+    },
+    {
+      "row_number": 12250,
+      "row_id": "0044aa4e608508b51a2d787aaa568c890ad9de8e31b38c8ab95d9d576ccede95",
+      "published": "2012-09-13",
+      "row": {
+        "artist": "Clark",
+        "album": "Fantasm Planes",
+        "year_released": "2012",
+        "genre": "Electronic",
+        "reviewed": "September 13, 2012"
+      }
+    },
+    {
+      "row_number": 3554,
+      "row_id": "00ef861f3226208c5b68a77c0020b1c220e3c25c7e06a23a0299883b7606ab48",
+      "published": "2020-02-24",
+      "row": {
+        "artist": "Sega Bodega",
+        "album": "Salvador",
+        "year_released": "2020",
+        "genre": "Electronic",
+        "reviewed": "February 24, 2020"
+      }
+    },
+    {
+      "row_number": 25709,
+      "row_id": "46c68a3b7ea6347b45965b619b2ce6cc0d3f6af03ca1c480d9622e874683fddc",
+      "published": "1999-01-12",
+      "row": {
+        "artist": "Don Caballero",
+        "album": "Singles Breaking Up, Vol. 1",
+        "year_released": "1999",
+        "genre": "Experimental / Metal / Rock",
+        "reviewed": "January 12, 1999"
+      }
+    },
+    {
+      "row_number": 17502,
+      "row_id": "00e08a3d95eff913f2443cf19e219bf606ec7d55a39c3a7299b004d4c132bec5",
+      "published": "2008-11-24",
+      "row": {
+        "artist": "Harry Pussy",
+        "album": "You'll Never Play This Town Again",
+        "year_released": "2008",
+        "genre": "Experimental / Rock",
+        "reviewed": "November 24, 2008"
+      }
+    },
+    {
+      "row_number": 7422,
+      "row_id": "00d8de0cb34d0e30508bdc6b42594117ab3a1b4a3c4dab9fccf774c13f677608",
+      "published": "2016-11-16",
+      "row": {
+        "artist": "Mantra Percussion",
+        "album": "Michael Gordon: Timber Remixed",
+        "year_released": "2016",
+        "genre": "Experimental",
+        "reviewed": "November 16, 2016"
+      }
+    },
+    {
+      "row_number": 3409,
+      "row_id": "00ff54440532b75d259cc4eb1966cac56a60a3cabb77cb1391f4a7865fadf58c",
+      "published": "2020-04-07",
+      "row": {
+        "artist": "Michael Vallera",
+        "album": "Window In",
+        "year_released": "2020",
+        "genre": "Experimental",
+        "reviewed": "April 7, 2020"
+      }
+    },
+    {
+      "row_number": 24569,
+      "row_id": "0331a5df3624053b44bbca628c5a9d2d2650d2cf879e7be392def36c4f7d0f09",
+      "published": "2002-06-20",
+      "row": {
+        "artist": "Mayday",
+        "album": "Old Blood",
+        "year_released": "2002",
+        "genre": "Folk/Country",
+        "reviewed": "June 20, 2002"
+      }
+    },
+    {
+      "row_number": 14895,
+      "row_id": "00ce34afee21d256ed00b2b88384f8fde65c42169d28c700b6c9ecfb77dba43a",
+      "published": "2011-03-29",
+      "row": {
+        "artist": "Erland & the Carnival",
+        "album": "Nightingale",
+        "year_released": "2011",
+        "genre": "Folk/Country",
+        "reviewed": "March 29, 2011"
+      }
+    },
+    {
+      "row_number": 3655,
+      "row_id": "08804c3cede16ae0fd0bec27ce0be1fb6b8285d45dd2ac2336de6beb10f79308",
+      "published": "2020-01-23",
+      "row": {
+        "artist": "Sarah Mary Chadwick",
+        "album": "Please Daddy",
+        "year_released": "2020",
+        "genre": "Folk/Country",
+        "reviewed": "January 23, 2020"
+      }
+    },
+    {
+      "row_number": 16693,
+      "row_id": "06007284e4b00c5d41dd64c9d347c2e1d0e81b34369291d36347dcfae8763351",
+      "published": "2009-08-25",
+      "row": {
+        "artist": "Arve Henriksen",
+        "album": "Cartography",
+        "year_released": "2008",
+        "genre": "Global / Jazz",
+        "reviewed": "August 25, 2009"
+      }
+    },
+    {
+      "row_number": 6990,
+      "row_id": "064b7fad2e7f63fad1c1ea81f6ef967454a89f68f47e3d733815145b6899e094",
+      "published": "2017-03-31",
+      "row": {
+        "artist": "Janka Nabay and the Bubu Gang",
+        "album": "Build Music",
+        "year_released": "2017",
+        "genre": "Global",
+        "reviewed": "March 31, 2017"
+      }
+    },
+    {
+      "row_number": 2097,
+      "row_id": "2da218d2c3f54f794aac117a4083f921408a817bbcdcad7d074deb859f89ca6a",
+      "published": "2021-07-02",
+      "row": {
+        "artist": "Hailu Mergia",
+        "album": "Tezeta",
+        "year_released": "2021",
+        "genre": "Global",
+        "reviewed": "July 2, 2021"
+      }
+    },
+    {
+      "row_number": 24385,
+      "row_id": "03a6beb0b253f35a387ab4a96da66921cc5b2d2d9ac98209fccb53700a6de932",
+      "published": "2002-09-02",
+      "row": {
+        "artist": "People Under the Stairs",
+        "album": "O.S.T.",
+        "year_released": "2002",
+        "genre": "Jazz / Rap",
+        "reviewed": "September 2, 2002"
+      }
+    },
+    {
+      "row_number": 5872,
+      "row_id": "04adbad2432ea2cc4812d586cd028b99a81c931dc66afcdceaa8b6de31753a33",
+      "published": "2018-03-06",
+      "row": {
+        "artist": "Seun Kuti & Egypt 80",
+        "album": "Black Times",
+        "year_released": "2018",
+        "genre": "Jazz",
+        "reviewed": "March 6, 2018"
+      }
+    },
+    {
+      "row_number": 3174,
+      "row_id": "0de7e891146e3320b134dba947a958911017e23439f9d8bec508feda1db46276",
+      "published": "2020-06-18",
+      "row": {
+        "artist": "Ambrose Akinmusire",
+        "album": "on the tender spot of every calloused moment",
+        "year_released": "2020",
+        "genre": "Jazz",
+        "reviewed": "June 18, 2020"
+      }
+    },
+    {
+      "row_number": 23722,
+      "row_id": "030fd1a5a5d2687ae53adf035165919d4bb1257d9d65f7793b30409e49804bed",
+      "published": "2003-05-14",
+      "row": {
+        "artist": "El Guapo",
+        "album": "Fake French",
+        "year_released": "2003",
+        "genre": "Metal / Rock",
+        "reviewed": "May 14, 2003"
+      }
+    },
+    {
+      "row_number": 13812,
+      "row_id": "02609145f34d9840da712395d111bc3906a2608a41c357617a4b6cdea422dae3",
+      "published": "2012-03-14",
+      "row": {
+        "artist": "Primitive Weapons",
+        "album": "The Shadow Gallery",
+        "year_released": "2012",
+        "genre": "Metal",
+        "reviewed": "March 14, 2012"
+      }
+    },
+    {
+      "row_number": 2009,
+      "row_id": "0b9a36895da5363986e0ddace2b69b57d7b95756fef0349df82c53dde94419f5",
+      "published": "2021-08-02",
+      "row": {
+        "artist": "King Woman",
+        "album": "Celestial Blues",
+        "year_released": "2021",
+        "genre": "Metal",
+        "reviewed": "August 2, 2021"
+      }
+    },
+    {
+      "row_number": 23620,
+      "row_id": "00a9dfb4375eae56ee1a2ae31cb25329e351358aac96bbf51db0ece5e25cde2e",
+      "published": "2003-06-17",
+      "row": {
+        "artist": "Surface of Eceon",
+        "album": "Dragyn",
+        "year_released": "2003",
+        "genre": "N/A",
+        "reviewed": "June 17, 2003"
+      }
+    },
+    {
+      "row_number": 8664,
+      "row_id": "00592c11dbc39fc14f00df2e7bf66992151e6edc74dda1c7529a8ca5fa78eb7e",
+      "published": "2015-11-02",
+      "row": {
+        "artist": "Various Artists",
+        "album": "[Cease & Desist] DIY! (Cult classics from the Post-Punk era 1978 - 82)",
+        "year_released": "2015",
+        "genre": "N/A",
+        "reviewed": "November 2, 2015"
+      }
+    },
+    {
+      "row_number": 1260,
+      "row_id": "06ef7df984d9cadd2df2596fbbdd76b63e205652265c22473c7951f205e2fc8a",
+      "published": "2022-04-27",
+      "row": {
+        "artist": "Haru Nemuri",
+        "album": "Shunka Ryougen",
+        "year_released": "2022",
+        "genre": "N/A",
+        "reviewed": "April 27, 2022"
+      }
+    },
+    {
+      "row_number": 21424,
+      "row_id": "01e921b1893734dc277bedcf7462379eeb9c27c733aec30de730b430df7b2ee9",
+      "published": "2005-07-08",
+      "row": {
+        "artist": "Róisín Murphy",
+        "album": "Ruby Blue",
+        "year_released": "2005",
+        "genre": "Pop/R&B / Electronic",
+        "reviewed": "July 8, 2005"
+      }
+    },
+    {
+      "row_number": 10469,
+      "row_id": "00ac4cc36868e42d908f7a49d21c808df7b69a0e72d2229a647db17ce2c42781",
+      "published": "2014-03-28",
+      "row": {
+        "artist": "2NE1",
+        "album": "Crush",
+        "year_released": "2014",
+        "genre": "Pop/R&B",
+        "reviewed": "March 28, 2014"
+      }
+    },
+    {
+      "row_number": 2269,
+      "row_id": "01c2af57e3e4e798997f36d9a504ea2d11cb12f8c4bc267ff0b2d7ce12cd70c7",
+      "published": "2021-05-05",
+      "row": {
+        "artist": "Rochelle Jordan",
+        "album": "Play With the Changes",
+        "year_released": "2021",
+        "genre": "Pop/R&B",
+        "reviewed": "May 5, 2021"
+      }
+    },
+    {
+      "row_number": 25620,
+      "row_id": "f630b3f22bef4055b557b12cfa5b765e50c8b78c4c3cc0b476f61c5c8563a6a3",
+      "published": "1999-11-30",
+      "row": {
+        "artist": "Q-Tip",
+        "album": "Amplified",
+        "year_released": "1999",
+        "genre": "Rap",
+        "reviewed": "November 30, 1999"
+      }
+    },
+    {
+      "row_number": 23285,
+      "row_id": "018e3863e6fd6d07676c4188bb73887e7ebd61566881c566310131c05aee143a",
+      "published": "2003-10-08",
+      "row": {
+        "artist": "C-Rayz Walz",
+        "album": "Ravipops (The Substance)",
+        "year_released": "2003",
+        "genre": "Rap",
+        "reviewed": "October 8, 2003"
+      }
+    },
+    {
+      "row_number": 9275,
+      "row_id": "00e539ada195b654f87f43311d8ce4b99dafc9b8b0b190c7bb67cada4ed2ea44",
+      "published": "2015-04-23",
+      "row": {
+        "artist": "Roach Gigz",
+        "album": "The Float",
+        "year_released": "2015",
+        "genre": "Rap",
+        "reviewed": "April 23, 2015"
+      }
+    },
+    {
+      "row_number": 2436,
+      "row_id": "00a6203f1e81dd6de72691fc7835b86269a69fb75f90ea6364c842dfe4acbefe",
+      "published": "2021-03-11",
+      "row": {
+        "artist": "Mavi",
+        "album": "End of the Earth EP",
+        "year_released": "2021",
+        "genre": "Rap",
+        "reviewed": "March 11, 2021"
+      }
+    },
+    {
+      "row_number": 25642,
+      "row_id": "09f6318175d784ad728ca5e3d1928eb77fb1fea70263e9af5f703428eac14721",
+      "published": "1999-09-28",
+      "row": {
+        "artist": "Grandaddy",
+        "album": "Signal to Snow Ratio EP",
+        "year_released": "1999",
+        "genre": "Rock",
+        "reviewed": "September 28, 1999"
+      }
+    },
+    {
+      "row_number": 25536,
+      "row_id": "003932a290ca798c4f796e7f1233955c05017a33c8178f4469ef18803e1131a9",
+      "published": "2000-05-09",
+      "row": {
+        "artist": "Calexico",
+        "album": "Hot Rail",
+        "year_released": "2000",
+        "genre": "Rock",
+        "reviewed": "May 9, 2000"
+      }
+    },
+    {
+      "row_number": 15910,
+      "row_id": "00187f82316fb12bedc64dfd1835c0f4cf02c0106ebe9abdefdbc0a22214e28f",
+      "published": "2010-05-04",
+      "row": {
+        "artist": "Baby Dee",
+        "album": "A Book of Songs for Anne Marie",
+        "year_released": "2010",
+        "genre": "Rock",
+        "reviewed": "May 4, 2010"
+      }
+    },
+    {
+      "row_number": 1861,
+      "row_id": "004a8728f09d7e1de0893401d900acfad57fdb60edc0cf39df0a2e7410635b20",
+      "published": "2021-09-21",
+      "row": {
+        "artist": "Lowertown",
+        "album": "The Gaping Mouth",
+        "year_released": "2021",
+        "genre": "Rock",
+        "reviewed": "September 21, 2021"
+      }
+    },
+    {
+      "row_number": 25633,
+      "row_id": "29ea5db666732d244edc2dc2695ab3d8465c6c37b67deb7751a994afc7401641",
+      "published": "1999-10-12",
+      "row": {
+        "artist": "Underworld",
+        "album": "King of Snake EPs",
+        "year_released": "1999",
+        "genre": "Electronic",
+        "reviewed": "October 12, 1999"
+      }
+    },
+    {
+      "row_number": 19794,
+      "row_id": "00903fd1036a79e678ddcf72a74aa5204beaa4afce65cf4f5ec0b4575ea05c7e",
+      "published": "2006-12-08",
+      "row": {
+        "artist": "Schneider TM",
+        "album": "Skoda Mluvit",
+        "year_released": "2006",
+        "genre": "Electronic",
+        "reviewed": "December 8, 2006"
+      }
+    },
+    {
+      "row_number": 4514,
+      "row_id": "006c6054445077c4ef8d67f3dcb3d7c0f12ac139d437204963ad544d1d5c4845",
+      "published": "2019-04-24",
+      "row": {
+        "artist": "Kornél Kovács",
+        "album": "Stockholm Marathon",
+        "year_released": "2019",
+        "genre": "Electronic",
+        "reviewed": "April 24, 2019"
+      }
+    },
+    {
+      "row_number": 2280,
+      "row_id": "01289861d9d294aea8a210896e0319bbcf767c6a237c5f539d380c5c22047f7f",
+      "published": "2021-05-01",
+      "row": {
+        "artist": "Telex",
+        "album": "This Is Telex",
+        "year_released": "2021",
+        "genre": "Electronic / Pop/R&B",
+        "reviewed": "May 1, 2021"
+      }
+    },
+    {
+      "row_number": 25646,
+      "row_id": "48b8c967f0c836cd2db648d61e00d6c03188e02edc6a76a647bcb5f122b52bbe",
+      "published": "1999-09-21",
+      "row": {
+        "artist": "Stereolab",
+        "album": "Cobra and Phases Group Play Voltage in the Milky Night",
+        "year_released": "1999",
+        "genre": "Experimental",
+        "reviewed": "September 21, 1999"
+      }
+    },
+    {
+      "row_number": 20215,
+      "row_id": "0165e9db978a5ca820dc2579b81a8289d07aaa2395220e2b8bc6509f06dcec5c",
+      "published": "2006-07-28",
+      "row": {
+        "artist": "Our Brother the Native",
+        "album": "Tooth & Claw",
+        "year_released": "2006",
+        "genre": "Experimental / Folk/Country",
+        "reviewed": "July 28, 2006"
+      }
+    },
+    {
+      "row_number": 4920,
+      "row_id": "017626073fa593277b5a64840265cba81b0e98309e1e0f2072b465509401b306",
+      "published": "2018-12-07",
+      "row": {
+        "artist": "Heather Leigh",
+        "album": "Throne",
+        "year_released": "2018",
+        "genre": "Experimental",
+        "reviewed": "December 7, 2018"
+      }
+    },
+    {
+      "row_number": 3316,
+      "row_id": "012188a0b666293a78b9704a0f38d68b52d063a1284c5ef9036d16597e180b41",
+      "published": "2020-05-05",
+      "row": {
+        "artist": "Minais B",
+        "album": "Quiet Bloom",
+        "year_released": "2020",
+        "genre": "Experimental",
+        "reviewed": "May 5, 2020"
+      }
+    },
+    {
+      "row_number": 22845,
+      "row_id": "0350a2d160ec7e00bf54b9883bf68bd7743aaf57d7bf1298c13aafb29a7e1363",
+      "published": "2004-03-28",
+      "row": {
+        "artist": "Iron & Wine",
+        "album": "Our Endless Numbered Days",
+        "year_released": "2004",
+        "genre": "Folk/Country",
+        "reviewed": "March 28, 2004"
+      }
+    },
+    {
+      "row_number": 7519,
+      "row_id": "02a348233138e78d0efdf7b02289f4e79d477e6dd6e55220a9afae9a3e83a711",
+      "published": "2016-10-20",
+      "row": {
+        "artist": "Matt Kivel",
+        "album": "Fires on the Plain",
+        "year_released": "2016",
+        "genre": "Folk/Country",
+        "reviewed": "October 20, 2016"
+      }
+    },
+    {
+      "row_number": 1567,
+      "row_id": "09ea6abdacf74c3ccdf0027f364acd097247ec68420d8583a31b197fea118b19",
+      "published": "2022-01-19",
+      "row": {
+        "artist": "Grace Cummings",
+        "album": "Storm Queen",
+        "year_released": "2022",
+        "genre": "Folk/Country",
+        "reviewed": "January 19, 2022"
+      }
+    }
+  ]
+}

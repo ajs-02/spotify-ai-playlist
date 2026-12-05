@@ -1,0 +1,810 @@
+{
+  "schema_version": 1,
+  "selection_id": "8ce8d267643622f22994760f5efa1a178b9d913c210ca2324dc908dbf61e7004",
+  "reviews": [
+    {
+      "row_id": "07175429f929b6cdb167aba3134dd67d640bc0fcf5b47d2b20b2a3f0aac8093b",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22FM+%28Fantasma+reMixes%29%22+AND+artist%3A%22Cornelius%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "0006b28b8f4cf238d668e4975d01e4ddb897de4ccc990e018edf18b268cc0898",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Collected+Simplesongs+of+My+Temporary+Past%22+AND+artist%3A%22Schlammpeitziger%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/355ea194-95a4-4864-98e7-5e56220defc3?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0019e83c6ddb441be06f260af61c9bf493308506aa411b0b18d7cf10053cab65",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Luminosity+Device%22+AND+artist%3A%22Surgeon%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/7cd6701b-a92d-40be-abf7-4e9ff9babc18?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00799355e732bda28acd3df61a57c30afabfaeb7096c917b30c606ade613b5a0",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Darklife%22+AND+artist%3A%22death%E2%80%99s+dynamic+shroud%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/9e82fc30-8632-4687-ab53-c90bef061e41?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "27bd0fbd264caa2fae04d9716c3e62af397fe01a9b6c59e5dbddcd960333f7ed",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Singles+1995-1997%22+AND+artist%3A%22The+Wedding+Present%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "00a97718a9a90ab2ac2da27d0eef651afacaa4e28aa636a34d21b545e4a8b607",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Rutland+Isles%22+AND+artist%3A%22Eric+Idle%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "00388a1ace9f11a9b171d5e8b301db2c14d68bef8a0e71c3f69a0b7d1204abd9",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Fratello+Mare%22+AND+artist%3A%22Mike+Cooper%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/479109f4-4b9a-46d2-bf54-c383b0da5e8a?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "000a3b31b520057d401da530d067a36e732c13e6c58a83989a8f72ef81374e3b",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Evergreen%22+AND+artist%3A%22Caroline+Shaw%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "9fc9faa06f56b88a6b69323fbb3a93d3e059841217c8b299362158b8fcb5c943",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22I+See+a+Darkness%22+AND+artist%3A%22Bonnie+%E2%80%9CPrince%E2%80%9D+Billy%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/c9557957-1e60-3aae-ac7d-7177feffe2d2?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00f357281e46b3da73ce2079e1047e6230aa0130c6a2090723e307cba8a6b196",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Cut+Yourself+a+Switch%22+AND+artist%3A%22Catherine+Irwin%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/6d55859e-974e-4828-bea2-9e2105c58077?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0035687cdf0ab5af60a428ce2b44cb14cc4f2f3bf238984b656fa91b621b7638",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Golden+Record%22+AND+artist%3A%22Little+Scream%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/8433fd85-1114-4962-8391-bbdef7df5c68?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "041b8e45f2d7761bee4be27381e0a6440c556b6bf76f62bc4bcba4b238d6044c",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Reunions%22+AND+artist%3A%22Jason+Isbell+and+the+400+Unit%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/9ef73150-ae3b-4006-a5f7-3b5072268acf?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "5e0c7796396efaa0e0b3fdd584902ae87f2293ebe7ffda0ca358b0e52c874cda",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Livro%22+AND+artist%3A%22Caetano+Veloso%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/c61a099a-7501-46e3-8d13-d048c1216dfa?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0311cb38dc2d04245ce5101e708452b35c5118211789ddc2656fcb34b8d17745",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Big+Bang%22+AND+artist%3A%22King+Kong%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "02daac72d9cc60ded0c1d28712f23a1ac8f7ba049f6223028ca6f3befdb54626",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Matangi%22+AND+artist%3A%22M.I.A.%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/f39eab7e-c1b6-4b08-98ad-71a7e8e40ed8?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00507abedc931ae86784304fbfe8c3c179089c89c13250a4ed95ca3cc38c92ce",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Deja%22+AND+artist%3A%22Bomba+Est%C3%A9reo%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/3fda5f62-3611-4450-b8a2-333fbae1653a?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "bf2429df743cb57fccd7977ae04f322c06f6b7f94077c91b15d43e97de7f8013",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Interstellar+Space+Revisited%3A+The+Music+of+John+Coltrane%22+AND+artist%3A%22Gregg+Bendian%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "01720708eae3d679e5af76f942108cc8e4e94b051dd9b405a6d17b5d150a9e2d",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Arms%22+AND+artist%3A%22Zs%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/f266c388-6016-4963-8c0f-26d3354f09a1?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "023ad7a581a4630cb53b075a2bf4904d648bcf21c016a474965df8707d3fe631",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Finding+Shore%22+AND+artist%3A%22Tom+Rogerson%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "0335340b8f793d488c6346e884aa55945a9e17a1b9c3c824b5274f5df1e6d7b1",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Opening%22+AND+artist%3A%22Tord+Gustavsen+Trio%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/2eb4b774-3ded-41e4-88a2-433855a59574?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "044083e30196ca7fa7528509979362f925f45a75686cc8fe19b6f12249f475d2",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Snuffbox+Immanence%22+AND+artist%3A%22Ghost%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/19c4b3e8-5622-4b09-85fa-3674bd84ae54?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "015084de9f6f99de0c8a749a7fb05cbdba2800d08bc253a0881c63e7099c9ad2",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Settle+Down+City%22+AND+artist%3A%22Young+Widows%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/53c704aa-f7f8-4daf-a227-6026a8d67c63?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "01b637bab9c73bc9371826bae4e1c073a35e219aee5378d90a1e9e5450e7e3e1",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Abandon+All+Life%22+AND+artist%3A%22Nails%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/f2ed8752-3a26-4caf-a108-676f4f89c857?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "05db81557daedc1301e82db39c07b23623a80043b43b7a5bb1cabd60c2652f05",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22I+Let+It+In+and+It+Took+Everything%22+AND+artist%3A%22Loathe%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/0e038f39-8eae-4088-8340-e42e2fd831f1?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "f3cf22998fd9183285135cf51875bffdde34c87cd626af7e5f7dec36ee3ebda6",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Straight+Lines%22+AND+artist%3A%22Ken+Vandermark%27s+Joe+Harriott+Project%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/5dd7d214-90af-473c-81af-79336f727994?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "007a71c901255debf45daf325584c1e90b1ea79e24b1f8f5e51421f2eb573a19",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22This+Affair+Never+Happened...+And+Here+Are+Eleven+Songs+About+It%22+AND+artist%3A%22Bigger+Lovers%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "0020feaa5894b63179ec2ace638e249ae27cf5e03aa1afaf4ab749f21f72a5ff",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Constantinople%22+AND+artist%3A%22Ides+of+Gemini%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/d6d2c269-0319-4382-a13c-71ecacb77f27?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "02cd503fb8750652bbbeddb364444554e47c00ec3ff229f533d7984ad3767a0d",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Live+in+Maui%22+AND+artist%3A%22The+Jimi+Hendrix+Experience%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "02b0fc023c229fe1c62ad39e57a936b4f4265b65fb1d91d2ebe5ed4ca0c6703e",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22England+Made+Me%22+AND+artist%3A%22Black+Box+Recorder%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/b560e024-580d-407f-9e0f-214a12632302?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "004fc74ac13dcd3405e8d0199a4cbb89881eed39e405a8311de593b6ae95a724",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22604%22+AND+artist%3A%22Ladytron%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/93647371-e84e-4693-b817-e99a93323db7?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "000db03086d79598ffb2f2562009b57e0d0554adad1b2c9cf395a8875e6db5a4",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Soul+of+a+Woman%22+AND+artist%3A%22Sharon+Jones+and+the+Dap-Kings%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/01b85ef5-e4bc-4caf-a698-dabb30e9b7ee?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "005b315a4f792328cc1a9027b0d35eefd15778caca528427b7a4f6e1a0f82c6a",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Monologues+EP%22+AND+artist%3A%22Ogi%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "4be69702dd1d85eb859cdda50bb621dc185fc436c64e57fa833712a8ec90de4a",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Roots+Come+Alive%22+AND+artist%3A%22The+Roots%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/a3a03bd6-8f80-4732-8eec-7455e0eb8518?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00314763caec0c1cc0d968aa7ae37189ebaf2b8d2e33e5535cb3933c7f719f74",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Elephant+Eyelash%22+AND+artist%3A%22WHY%3F%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/1ff69c39-fa91-4f79-ab99-82a92df23b79?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00974db64127499ba6997642e387ff6c6c010ac9cf2e6d29f405ef367bf63957",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Rap+Album+Two%22+AND+artist%3A%22Jonwayne%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/17561c6b-0a37-4014-877a-db13b169b56d?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0008f2462b98ba2a481a26d87b48f4d105e426a3f18624924a39fe837405a420",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Black+Vladimir%22+AND+artist%3A%22Meyhem+Lauren%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "038e3b3345db438c82772b1e578081c54ef92cbeada50f96871cdf0d95d892aa",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Kustom+Karnal+Blackxploitation%22+AND+artist%3A%22Unrest%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/08d9f090-7bd4-432f-81ad-25d3f87a7cb6?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0005899c880b1b7bb45cf9e85a0a7670d4056678a704980d40cbe3b24608d322",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Palo+Santo%22+AND+artist%3A%22Shearwater%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/157b51f8-1a3b-49db-8811-b5b860dd3210?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0006fdf5ff8a41b6a77a1bea4bd9c803cb43e405336a1b12b9b809b379f69355",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Weird+Moons%22+AND+artist%3A%22Jack+Name%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/8b0d52ba-fd59-49be-b269-51952a3d93d2?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00005bfc89578e4a676a4d9f389a671c6c34fd3e9e81566e05e62a9597c2d329",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22No+Horizon+EP%22+AND+artist%3A%22Wye+Oak%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "0822061a14411ca9f09b73ca382048e3dff4e8f2205d4ce1e0aa2fb9b712b0b2",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Rhythm+and+Stealth%22+AND+artist%3A%22Leftfield%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/2eee9f14-66d5-426c-ae32-7821c2ef194d?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0041a8e3fe7587ef16e026108a1d170ce2a335670a14830f2e0be8454a4f0039",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Brotherhood%22+AND+artist%3A%22The+Chemical+Brothers%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/78cdd726-2d25-4445-9eb4-94cf9cf1cc95?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "002fbb5225e204c393aed0b56802c98900d3152bfd70f53a463930808c77a5f1",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Dagdr%C3%B8m%22+AND+artist%3A%22Nadja%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/4c25c654-2ed2-49a3-99fb-46221e58f13d?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00d1d69d06762d1144caca8fb0dc9c5d0376db10b1b4363f2b81166ece0f0ae9",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22In+It+for+the+Money+%28Remastered+Expanded+Edition%29%22+AND+artist%3A%22Supergrass%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "4191880883a57c8a51a398f76e51a0ffe50306e494071b2dfa348d598621edc4",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Iron+Apple+EP%22+AND+artist%3A%22Ui%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "00c918141c70adca6df856f3101a71f1f1df3233cb1d2d10c8923d97532d0e98",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Out+of+the+Shadow%22+AND+artist%3A%22Rogue+Wave%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/df66511b-d830-4ab2-9eb4-c56f2f41713b?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0040cc5019906a70bbcdfd222d926485ea26be9be73435498529ca38df9983c9",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Persona%22+AND+artist%3A%22Puce+Mary%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/58aa2da9-eacb-4297-978d-cd4f2c2e32ac?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "001e0d718deef89e98dd148df12dfb88904e46da18056b75d758d7d38ac1fafa",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Soundness+of+Mind%22+AND+artist%3A%22Liila%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/ac75e4af-25bc-4e27-ad1d-ff39a9a6c045?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "015c6f4c907b1867b1ae2c812a531db5609573fa4cf1bcfb611ecb83d9451c87",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Mighty+Ship%22+AND+artist%3A%22Angela+Desveaux%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "00bf8c4b1d82d768d58cf9928ce4060bd873dc5811e4339912771c1dd4042750",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Lodestar%22+AND+artist%3A%22Shirley+Collins%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/eadc1a3c-fc44-4aa1-97d9-4484fa91695c?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0470bb615c5bae83d6bd392084af2f1ca829be04f12ea4c84917574883cf5d25",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Take+It+Like+a+Man%22+AND+artist%3A%22Amanda+Shires%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/898c623a-7e0b-4086-b37e-cda159b4853d?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "049775edf48125268d2dfa655c4b1932b973d8d448de8906c9d90be524554f57",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Haih+or+Amortecedor%22+AND+artist%3A%22Os+Mutantes%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/89a5eff2-8333-4aef-b876-0922d52e4f63?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "056688720d43e3db9d8da99c123442dabf04ce53ef4f37251160feec0b7bfdcc",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22To+Syria%2C+With+Love%22+AND+artist%3A%22Omar+Souleyman%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/3d7eb2d9-948c-4bdb-9b69-1768c44e92a0?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "28b245d7a82364593ab25cd95010da766594eb645b187eada01a72d89afa1eaa",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Got+to+Be+Tough%22+AND+artist%3A%22Toots+and+the+Maytals%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "039ca38419280f2fa96442e273821a163662a172dc2798432933d333b3cb87db",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Living+Room%22+AND+artist%3A%22The+Life+Force+Trio%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "0332154e5b3d420fa182bf17526722e941c3aab9d4d0c264439683b7c6a86bbf",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Adornment+of+Time%22+AND+artist%3A%22Tyshawn+Sorey%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "0600b960409d29a9ea428ff7d2c0139d950771a8a96c13d90d9236d997e86dd9",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Blueblue%22+AND+artist%3A%22Sam+Gendel%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/4c2c65fb-71bc-416c-80a2-01b0940d9cb2?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "68ed12c66320acc6b47bdaf953b131f0e9a87e43fd85656c1637582c18169f5a",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Futureworld%22+AND+artist%3A%22Trans+Am%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/37ca24af-47a5-4c21-b217-583c85f6921d?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "027492b052f04c3e272ac4d17b5e7587310ec00a3d715c06f6c0a30411defdd3",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22El+Cielo%22+AND+artist%3A%22Dredg%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/a7de6cbd-46df-3a15-930f-7599808eb5d1?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "02176360bea62646455cfcfcd7b10653a0bdcf5bed2ea191f60cdb06b91f308c",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Sumerlands%22+AND+artist%3A%22Sumerlands%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/e62c420f-a87f-478c-9cc9-6abb0eca0246?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "089cec675be8b487164c6225e8d2dd22797f933c3175b147b9baaefc4c57ba20",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Impenetrable+Cerebral+Fortress%22+AND+artist%3A%22Gulch%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/c3cffa78-2e2a-4f14-8c1d-13d4612d2a80?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00839b0ac65715bfae3e5bf4bbfbe18dd54f88b7baea500cf34623c193fec153",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Lubricate+Your+Living-Room%22+AND+artist%3A%22Bionaut%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "00221e2543d17333b6622bd99c49f9e7b4384a98249bb4f2af4d99a21c4fd0e2",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Hubble+Drums%22+AND+artist%3A%22Hubble%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/4aaccd9f-bafa-4b72-89e6-2f11c9dea5cb?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "032d1bdea69a6447afc22bc56c3e5c31a785d9661706aad741bff38711d874c7",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Tuqoos%22+AND+artist%3A%22Julmud%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "0107ce65981ba6cfe3330ce4262c72adc37a492f0ea9f87e8a94ab882a97fdb0",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Charm%22+AND+artist%3A%22Bubba+Sparxxx%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/56c62d06-7405-495e-9c95-671a73cab901?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0070cd6bb2e59f64fac6ba54dc07f4295c240d71a493bfa881a2f74b66d9fcc6",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Coup+d%27Etat%22+AND+artist%3A%22G-Dragon%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/e1761fc8-bacc-4380-b340-a4d2a2d87613?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "005d4461d4509e653deff303866c6318b9d6b6a9c692aa55c37d39d3bee8bc17",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Two+Ribbons%22+AND+artist%3A%22Let%E2%80%99s+Eat+Grandma%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/2f06e168-8d4f-4253-8c85-4a097685ece0?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "f3e4d5de46a6597f1377de625258cbff30395bc03a79cff1feb4922dcdae4ba7",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Black+on+Both+Sides%22+AND+artist%3A%22Mos+Def%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/5ea268a0-f733-4058-b930-9eb5738a2237?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0036728fd69da5aeb43e9d5cadd2b433a83f48b1569126d26eba777c989b0a07",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Paper+Trail%22+AND+artist%3A%22T.I.%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/62147d7a-6270-42a8-b92e-3580ff18685f?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00bc3dd4b169bcd7d3bc737969c8241d87657f7cc91036baa09fe593d9019756",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Loyalty+Over+Love%22+AND+artist%3A%22OMB+Peezy%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/7eb73c88-d85c-4813-b30c-2e3faeb378ed?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "001800627f729043f81560f24f1d1138b26a1c4a13b140b07449fddb8e0edd6f",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22100+Miles+and+Walk%E2%80%99in%22+AND+artist%3A%22Rx+Papi%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "071c0f1cb324b1b327cfd79049666680a05e910844625676a5f9a86e4aee05c2",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Axxess+and+Ace%22+AND+artist%3A%22Songs%3A+Ohia%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "001f421698efdd2e73dfc67bb79e82ff14d55ccee637fb361110bb722f1a2f6c",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Some+Sweet+Relief%22+AND+artist%3A%22Speck+Mountain%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "0016d989db5482efc9e8d71ffc07bd4d1079e92b55b338bf91bbb8260daeb4ed",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22In+and+Out+and+Back+Again%22+AND+artist%3A%22Woven+Bones%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/50bcf419-6add-467e-bc32-f895ce7f6572?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "003336ab8fcecc9089cca10e2224047321385d95a8c2eefe25cd8b8ae1cd4fc8",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Survive+EP%22+AND+artist%3A%22Show+Me+the+Body%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "1f4193c620f4ae2e5612fa9ef60566b8ef92e85173bc1f4f0aa68d5508f66853",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Pick+Up%22+AND+artist%3A%22Solex%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/948c0ce1-0e71-470e-8c3f-316d21b1e717?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "007d1a713ffca90ac267fa56ebb7f5be4ec2609de10cea99bd025876144b72d6",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Regions+Less+Parallel%3A+Early+Works+%26+Rarities+MCMXCVI-MMIV%22+AND+artist%3A%22Auburn+Lull%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "0044aa4e608508b51a2d787aaa568c890ad9de8e31b38c8ab95d9d576ccede95",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Fantasm+Planes%22+AND+artist%3A%22Clark%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/ecbcd36c-85ff-4876-8c34-a483ea6bc431?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00ef861f3226208c5b68a77c0020b1c220e3c25c7e06a23a0299883b7606ab48",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Salvador%22+AND+artist%3A%22Sega+Bodega%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/af1e27b9-8c60-49f4-9876-034944de3fdc?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "46c68a3b7ea6347b45965b619b2ce6cc0d3f6af03ca1c480d9622e874683fddc",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Singles+Breaking+Up%2C+Vol.+1%22+AND+artist%3A%22Don+Caballero%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "00e08a3d95eff913f2443cf19e219bf606ec7d55a39c3a7299b004d4c132bec5",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22You%27ll+Never+Play+This+Town+Again%22+AND+artist%3A%22Harry+Pussy%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/8551f97e-64d1-45fe-928f-a3bd2ed72468?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00d8de0cb34d0e30508bdc6b42594117ab3a1b4a3c4dab9fccf774c13f677608",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Michael+Gordon%3A+Timber+Remixed%22+AND+artist%3A%22Mantra+Percussion%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "00ff54440532b75d259cc4eb1966cac56a60a3cabb77cb1391f4a7865fadf58c",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Window+In%22+AND+artist%3A%22Michael+Vallera%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/307031d1-6066-416f-9041-4fb7f27d2565?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0331a5df3624053b44bbca628c5a9d2d2650d2cf879e7be392def36c4f7d0f09",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Old+Blood%22+AND+artist%3A%22Mayday%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/a62ce347-b093-4be5-a74a-31d89c3a7ede?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00ce34afee21d256ed00b2b88384f8fde65c42169d28c700b6c9ecfb77dba43a",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Nightingale%22+AND+artist%3A%22Erland+%26+the+Carnival%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "08804c3cede16ae0fd0bec27ce0be1fb6b8285d45dd2ac2336de6beb10f79308",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Please+Daddy%22+AND+artist%3A%22Sarah+Mary+Chadwick%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/135a96dc-17da-4637-9340-0cfaf5b0fca6?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "06007284e4b00c5d41dd64c9d347c2e1d0e81b34369291d36347dcfae8763351",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Cartography%22+AND+artist%3A%22Arve+Henriksen%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/a6003709-4b3f-4f76-abf4-0c28c875a808?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "064b7fad2e7f63fad1c1ea81f6ef967454a89f68f47e3d733815145b6899e094",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Build+Music%22+AND+artist%3A%22Janka+Nabay+and+the+Bubu+Gang%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/ed90ad06-4bcd-40c0-82f2-df203f13222a?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "2da218d2c3f54f794aac117a4083f921408a817bbcdcad7d074deb859f89ca6a",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Tezeta%22+AND+artist%3A%22Hailu+Mergia%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "03a6beb0b253f35a387ab4a96da66921cc5b2d2d9ac98209fccb53700a6de932",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22O.S.T.%22+AND+artist%3A%22People+Under+the+Stairs%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/79d35845-7b0b-4624-9999-a13ca25c653f?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "04adbad2432ea2cc4812d586cd028b99a81c931dc66afcdceaa8b6de31753a33",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Black+Times%22+AND+artist%3A%22Seun+Kuti+%26+Egypt+80%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/e91a068b-7206-4538-a6e9-7684d41c7610?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0de7e891146e3320b134dba947a958911017e23439f9d8bec508feda1db46276",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22on+the+tender+spot+of+every+calloused+moment%22+AND+artist%3A%22Ambrose+Akinmusire%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/a35875e5-95b8-4465-9622-c0786c4d0601?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "030fd1a5a5d2687ae53adf035165919d4bb1257d9d65f7793b30409e49804bed",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Fake+French%22+AND+artist%3A%22El+Guapo%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/226a271a-d089-46eb-8f00-230ab3adde5b?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "02609145f34d9840da712395d111bc3906a2608a41c357617a4b6cdea422dae3",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Shadow+Gallery%22+AND+artist%3A%22Primitive+Weapons%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/f2f258f1-b085-4a1b-b93b-4ec2054c802e?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0b9a36895da5363986e0ddace2b69b57d7b95756fef0349df82c53dde94419f5",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Celestial+Blues%22+AND+artist%3A%22King+Woman%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/746b0867-8f9d-48eb-9fce-26ddb6210936?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00a9dfb4375eae56ee1a2ae31cb25329e351358aac96bbf51db0ece5e25cde2e",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Dragyn%22+AND+artist%3A%22Surface+of+Eceon%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "00592c11dbc39fc14f00df2e7bf66992151e6edc74dda1c7529a8ca5fa78eb7e",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22%5BCease+%26+Desist%5D+DIY%21+%28Cult+classics+from+the+Post-Punk+era+1978+-+82%29%22+AND+artist%3A%22Various+Artists%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "06ef7df984d9cadd2df2596fbbdd76b63e205652265c22473c7951f205e2fc8a",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Shunka+Ryougen%22+AND+artist%3A%22Haru+Nemuri%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "01e921b1893734dc277bedcf7462379eeb9c27c733aec30de730b430df7b2ee9",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Ruby+Blue%22+AND+artist%3A%22R%C3%B3is%C3%ADn+Murphy%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/5390aede-091b-49ee-bf00-c071cade07ef?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00ac4cc36868e42d908f7a49d21c808df7b69a0e72d2229a647db17ce2c42781",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Crush%22+AND+artist%3A%222NE1%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/c8acdad5-56a7-4f72-9610-4d4ceadc2d7e?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "01c2af57e3e4e798997f36d9a504ea2d11cb12f8c4bc267ff0b2d7ce12cd70c7",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Play+With+the+Changes%22+AND+artist%3A%22Rochelle+Jordan%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/0cb7c6f0-0e65-4354-a590-aeddc3c2c738?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "f630b3f22bef4055b557b12cfa5b765e50c8b78c4c3cc0b476f61c5c8563a6a3",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Amplified%22+AND+artist%3A%22Q-Tip%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/c405f436-c770-4d4c-ade1-5f95a83321b6?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "018e3863e6fd6d07676c4188bb73887e7ebd61566881c566310131c05aee143a",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Ravipops+%28The+Substance%29%22+AND+artist%3A%22C-Rayz+Walz%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/9487a551-7964-43e1-860b-1c3230597a4f?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00e539ada195b654f87f43311d8ce4b99dafc9b8b0b190c7bb67cada4ed2ea44",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Float%22+AND+artist%3A%22Roach+Gigz%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/eba2c3f4-3aaa-4fab-8cd4-60cfcebe2493?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00a6203f1e81dd6de72691fc7835b86269a69fb75f90ea6364c842dfe4acbefe",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22End+of+the+Earth+EP%22+AND+artist%3A%22Mavi%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "09f6318175d784ad728ca5e3d1928eb77fb1fea70263e9af5f703428eac14721",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Signal+to+Snow+Ratio+EP%22+AND+artist%3A%22Grandaddy%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "003932a290ca798c4f796e7f1233955c05017a33c8178f4469ef18803e1131a9",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Hot+Rail%22+AND+artist%3A%22Calexico%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/bfe2ebb2-a630-354f-a76d-9c4f604ddef6?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "00187f82316fb12bedc64dfd1835c0f4cf02c0106ebe9abdefdbc0a22214e28f",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22A+Book+of+Songs+for+Anne+Marie%22+AND+artist%3A%22Baby+Dee%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/b2d1abce-7c22-4c2a-93f5-14832755f726?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "004a8728f09d7e1de0893401d900acfad57fdb60edc0cf39df0a2e7410635b20",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22The+Gaping+Mouth%22+AND+artist%3A%22Lowertown%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/9120c428-f038-4287-b511-15c1e7c9f673?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "29ea5db666732d244edc2dc2695ab3d8465c6c37b67deb7751a994afc7401641",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22King+of+Snake+EPs%22+AND+artist%3A%22Underworld%22&fmt=json&limit=100",
+      "state": "missing",
+      "search_truncated": false
+    },
+    {
+      "row_id": "00903fd1036a79e678ddcf72a74aa5204beaa4afce65cf4f5ec0b4575ea05c7e",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Skoda+Mluvit%22+AND+artist%3A%22Schneider+TM%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/72764e73-858a-48e5-8de8-869f478620d0?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "006c6054445077c4ef8d67f3dcb3d7c0f12ac139d437204963ad544d1d5c4845",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Stockholm+Marathon%22+AND+artist%3A%22Korn%C3%A9l+Kov%C3%A1cs%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/9eea7ac4-3f85-48d1-a7d2-cb95afa10071?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "01289861d9d294aea8a210896e0319bbcf767c6a237c5f539d380c5c22047f7f",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22This+Is+Telex%22+AND+artist%3A%22Telex%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/a29b1349-d7a0-48d9-8781-1e2c6c43a8c9?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "48b8c967f0c836cd2db648d61e00d6c03188e02edc6a76a647bcb5f122b52bbe",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Cobra+and+Phases+Group+Play+Voltage+in+the+Milky+Night%22+AND+artist%3A%22Stereolab%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/cc718e39-9f0b-3c63-aa69-7ecd272ab0f7?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0165e9db978a5ca820dc2579b81a8289d07aaa2395220e2b8bc6509f06dcec5c",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Tooth+%26+Claw%22+AND+artist%3A%22Our+Brother+the+Native%22&fmt=json&limit=100",
+      "state": "ambiguous",
+      "search_truncated": false
+    },
+    {
+      "row_id": "017626073fa593277b5a64840265cba81b0e98309e1e0f2072b465509401b306",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Throne%22+AND+artist%3A%22Heather+Leigh%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/9faaf885-c8aa-4176-b8a2-ca3c5ae5201d?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "012188a0b666293a78b9704a0f38d68b52d063a1284c5ef9036d16597e180b41",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Quiet+Bloom%22+AND+artist%3A%22Minais+B%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/7dde6fc6-249f-40a6-b158-0bc35d2a9433?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "0350a2d160ec7e00bf54b9883bf68bd7743aaf57d7bf1298c13aafb29a7e1363",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Our+Endless+Numbered+Days%22+AND+artist%3A%22Iron+%26+Wine%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/e6e40798-61bb-4b73-bf49-94c400ef9368?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "02a348233138e78d0efdf7b02289f4e79d477e6dd6e55220a9afae9a3e83a711",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Fires+on+the+Plain%22+AND+artist%3A%22Matt+Kivel%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/05962471-606e-45e6-aa98-5431bd480182?inc=recordings+artist-credits&fmt=json"
+    },
+    {
+      "row_id": "09ea6abdacf74c3ccdf0027f364acd097247ec68420d8583a31b197fea118b19",
+      "search_url": "https://musicbrainz.org/ws/2/release/?query=release%3A%22Storm+Queen%22+AND+artist%3A%22Grace+Cummings%22&fmt=json&limit=100",
+      "state": "needs_review",
+      "search_truncated": false,
+      "proposal_url": "https://musicbrainz.org/ws/2/release/c37d504e-2016-4ee3-a4de-825fa47a97a0?inc=recordings+artist-credits&fmt=json"
+    }
+  ]
+}

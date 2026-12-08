@@ -1,0 +1,78 @@
+{
+  "input": {
+    "schema_version": 1,
+    "recording_id": "0c871a4a-efdf-47f8-98c2-cc277f806d2f",
+    "title": "Give Life Back to Music",
+    "artists": [
+      "Daft Punk",
+      "Nile Rodgers"
+    ],
+    "duration_ms": 274000,
+    "isrcs": [
+      "USQX91300101"
+    ],
+    "identity_source": "https://musicbrainz.org/ws/2/recording/0c871a4a-efdf-47f8-98c2-cc277f806d2f?inc=isrcs+artist-credits&fmt=json"
+  },
+  "result": {
+    "schema_version": 1,
+    "recording_id": "0c871a4a-efdf-47f8-98c2-cc277f806d2f",
+    "market": "US",
+    "status": "ambiguous",
+    "reason": "version_or_availability_not_unique",
+    "spotify_uri": null,
+    "identity_source": "https://musicbrainz.org/ws/2/recording/0c871a4a-efdf-47f8-98c2-cc277f806d2f?inc=isrcs+artist-credits&fmt=json",
+    "checked_at": "2026-12-08T05:18:52.511596+00:00",
+    "policy": "isrc-title-artists-duration-v1",
+    "endpoint": "https://api.spotify.com/v1/search",
+    "queries": [
+      "isrc:USQX91300101"
+    ],
+    "observations": [
+      {
+        "schema_version": 1,
+        "spotify_id": "10fbCavbRqZcQmZNIgK5Ti",
+        "title": "Give Life Back to Music",
+        "artists": [
+          "Daft Punk"
+        ],
+        "duration_ms": 274407,
+        "isrc": "USQX91300101",
+        "playable": true,
+        "available_markets": null,
+        "restrictions": {},
+        "linked_from": null,
+        "exact": false
+      },
+      {
+        "schema_version": 1,
+        "spotify_id": "0dEIca2nhcxDUV8C5QkPYb",
+        "title": "Give Life Back to Music",
+        "artists": [
+          "Daft Punk"
+        ],
+        "duration_ms": 275386,
+        "isrc": "USQX91300101",
+        "playable": true,
+        "available_markets": null,
+        "restrictions": {},
+        "linked_from": null,
+        "exact": false
+      },
+      {
+        "schema_version": 1,
+        "spotify_id": "5aPrFctv3WJZyJ99Ld7leT",
+        "title": "Give Life Back to Music",
+        "artists": [
+          "Daft Punk"
+        ],
+        "duration_ms": 274407,
+        "isrc": "USQX91300101",
+        "playable": true,
+        "available_markets": null,
+        "restrictions": {},
+        "linked_from": null,
+        "exact": false
+      }
+    ]
+  }
+}

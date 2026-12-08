@@ -2,10 +2,16 @@
 name = "spotify-ai-playlist"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = ["pydantic>=2.12,<3", "psycopg[binary]>=3.2,<4"]
+dependencies = [
+    "pydantic>=2.12,<3",
+    "psycopg[binary]>=3.2,<4",
+    "mcp>=1.20,<2",
+    "httpx>=0.29.0",
+]
 
 [project.scripts]
 playlist = "playlist.cli:main"
+playlist-spotify-mcp = "playlist.spotify:main"
 
 [build-system]
 requires = ["hatchling"]

@@ -1,9 +1,87 @@
 # Issue #19 validation
 
-Update: issue #38 has supplied the independent candidate pool and frozen sample
-in `data/coverage/t4a/`. The input blocker recorded below is historical; see
+## Completed live study — 2026-12-07
+
+Issue #38 supplied the independent pool of 794 recordings from 72 approved
+editions and the frozen 500-recording sample in `data/coverage/t4a/`.
+The live measurement and targeted retry are complete. The final report has
+`complete: true`, with no unresolved operational failures or ambiguous matches.
+
+| Metric | Available / 500 | Coverage | Missing |
+| --- | ---: | ---: | ---: |
+| Reviewed-edition resolution | 500 | 100% | 0 |
+| BPM | 379 | 75.8% | 121 |
+| Key and scale | 379 | 75.8% | 121 |
+| Low-level danceability | 379 | 75.8% | 121 |
+| High-level mood | 379 | 75.8% | 121 |
+| High-level genre | 379 | 75.8% | 121 |
+| Joint required features | 379 | 75.8% | 121 |
+| Joint all measured features | 379 | 75.8% | 121 |
+
+Key and scale are also reported individually in the machine-readable report.
+No invalid feature values were observed. Missing observations are HTTP 404s,
+not transport errors. Both feature levels use submission offset zero.
+
+| Edition decade | Available | Sample size | Coverage |
+| --- | ---: | ---: | ---: |
+| 1990s | 82 | 91 | 90.1% |
+| 2000s | 150 | 171 | 87.7% |
+| 2010s | 91 | 130 | 70.0% |
+| 2020s | 56 | 108 | 51.9% |
+
+Per-recording, genre, period, and artist breakdowns are preserved in the full
+report. This is a diversity sample conditional on approved reviewed editions,
+not a population-weighted estimate. Preparation limitations and the 48 unresolved
+upstream reviews remain documented in
 [candidate-preparation-validation.md](candidate-preparation-validation.md).
-The AcousticBrainz measurement itself remains to be run under #19.
+
+### Measurement and retry
+
+The initial command was:
+
+```powershell
+.venv/Scripts/python.exe -m playlist.cli measure-coverage --input data/coverage/t4a/sample.json --output artifacts/coverage
+```
+
+The initial run returned 292 available, 92 missing, and 116 blocked recordings.
+Eighteen MusicBrainz edition requests returned HTTP 503. A targeted retry reused
+the initial successful and 404 observations after verifying response hashes,
+retried the 18 failed editions, and made the 232 previously blocked feature
+requests. MusicBrainz requests were spaced at least three seconds apart; feature
+requests at least 1.1 seconds. Four further 503 attempts succeeded after backoff.
+All 18 editions recovered: 87 previously blocked recordings had all features,
+and 29 had missing data. No recording was replaced or resampled.
+
+The initial report completed at `2026-12-08T04:38:04Z`; the updated report completed
+at `2026-12-08T04:47:24Z` (December 7 in America/Los_Angeles). The final report
+combines the initial observations and targeted retry; it is not a second full
+refresh of all provider responses. Its retry provenance records that distinction.
+
+Frozen sample ID:
+`3ba5f917cb65ab7dbceb35f6690d63fe0e7669872fd42cea4bdeaafd6f0439f5`.
+
+The durable [result bundle](../data/coverage/t4-results/README.md) contains both
+reports, the retry request audit, all 830 source responses, and SHA-256 hashes.
+The original local runs remain under ignored `artifacts/coverage/`.
+
+### Final verification
+
+- Focused coverage and preparation tests: 26 passed.
+- Strict mypy checking: passed for all eight source files.
+- Full suite: 70 passed in 14.08 seconds against disposable PostgreSQL 18.
+- `scripts/verify_coverage_pool.py --dataset artifacts/t4a/reviews.csv`: passed;
+  source replay reproduced the 794-candidate pool and original 500-ID freeze.
+- Result audit: all 500 unique IDs match the original sample; each summary
+  denominator totals 500; all prior completed states are unchanged; all 830
+  compressed source-response hashes match their report references.
+
+Issue #19's AcousticBrainz study is complete. Spotify matching and the combined
+Spotify coverage column remain in #36; this study makes no Spotify coverage claim.
+
+## Historical implementation validation
+
+The sections below retain the implementation checks and the original input
+blocker. Issue #38 and the completed live study above resolve that blocker.
 
 Validated on 2026-12-01 using the locked Python environment. Coverage tests use
 controlled MusicBrainz and AcousticBrainz responses and inspect the saved sample,

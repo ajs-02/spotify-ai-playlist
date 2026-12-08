@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "sample_id": "3ba5f917cb65ab7dbceb35f6690d63fe0e7669872fd42cea4bdeaafd6f0439f5",
+  "sample_path": "../t4a/sample.json",
+  "initial_measured_at": "2026-12-08T04:38:04.016888+00:00",
+  "final_measured_at": "2026-12-08T04:47:24.513940+00:00",
+  "complete": true,
+  "summary": {
+    "denominator": 500,
+    "original_denominator": 500,
+    "resolution": {
+      "available": 500,
+      "missing": 0,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 1.0,
+      "fraction_of_original": 1.0
+    },
+    "bpm": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "key": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "scale": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "key_scale": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "danceability": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "mood": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "genre": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "joint_required": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "joint_all": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    }
+  },
+  "formerly_blocked": {
+    "available": 87,
+    "missing": 29
+  },
+  "source_response_count": 830,
+  "retry_provenance": {
+    "prior_report": "artifacts\\coverage\\run-555e5bed-795e-4948-8bca-9d5d7804392a\\report.json",
+    "prior_measured_at": "2026-12-08T04:38:04.016888+00:00",
+    "retry_started_at": "2026-12-08T04:41:27.323271+00:00",
+    "policy": "Reuse verified prior successful and HTTP 404 observations; retry failed requests and perform previously blocked feature lookups. Original sample unchanged.",
+    "request_audit": "artifacts\\coverage\\run-76e939a6-1113-48b7-bca3-aef7cabe352d.requests.jsonl",
+    "counts": {
+      "live_urls": 250,
+      "available": 192,
+      "reused": 822,
+      "missing": 58,
+      "failed_attempts": 4
+    }
+  },
+  "artifacts": {
+    "initial-report.json.gz": "58139440b48d91fea9935a9d766dda2341b6667e87f7f75ecad55e64107f36e8",
+    "README.md": "6b2ca8f624686fac631509a3361c9a4c718c9774dbe4d0aa407667e5bffbc84b",
+    "report.json.gz": "cabf17d9fbb2bad34e5ca4f32d4c7d3febc30110725d63b27d909963917b1105",
+    "retry-requests.jsonl": "492b5b0d5cf63c03f100178cc91ff325928fbf88ee219081d899d9528685257e",
+    "sources.tar": "45c6f159e8071397fe0faeee98fd6a963c312a25545ad584078c584fce331bba"
+  }
+}

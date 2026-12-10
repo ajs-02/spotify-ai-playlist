@@ -4,6 +4,7 @@ For real reviewed-album preparation, see [Reviewed album ingestion](docs/ingesti
 For the independent 500-recording study, see [AcousticBrainz coverage](docs/coverage.md).
 The real input pool and frozen sample are ready: see [Candidate preparation](docs/candidate-preparation.md).
 For read-only Spotify identity matching, see [Spotify MCP matching](docs/spotify-matching.md).
+For Spotify and combined coverage on that frozen sample, see [Spotify coverage](docs/spotify-coverage.md).
 
 Issue #16 establishes the executable fixture boundary. It does not call MusicBrainz,
 AcousticBrainz, a model, or Spotify. All recordings and review passages are synthetic.

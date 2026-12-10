@@ -65,6 +65,7 @@ def test_mcp_confirms_exact_independent_recording_and_retains_provenance():
     ([{**TRACK, "artists": [{"name": "Cover Artist"}]}], RECORDING, "ambiguous"),
     ([{**TRACK, "external_ids": {"isrc": "USAAA1200002"}}], RECORDING, "ambiguous"),
     ([TRACK], {**RECORDING, "isrcs": []}, "ambiguous"),
+    ([TRACK], {**RECORDING, "duration_ms": None}, "ambiguous"),
     ([{**TRACK, "is_playable": False}], RECORDING, "market_dependent"),
     ([{**TRACK, "is_playable": None, "available_markets": []}], RECORDING, "market_dependent"),
     ([{**TRACK, "linked_from": {"id": "B" * 22}}], RECORDING, "ambiguous"),
@@ -80,6 +81,12 @@ def test_duplicate_search_hits_count_as_one_spotify_identity():
     result = call_match([TRACK, TRACK])
     assert result["status"] == "confirmed"
     assert len(result["observations"]) == 1
+
+
+def test_spotify_lowercase_isrc_is_compared_in_canonical_form():
+    result = call_match([{**TRACK, 'external_ids': {'isrc': 'usaaa1200001'}}])
+    assert result['status'] == 'confirmed'
+    assert result['observations'][0]['isrc'] == 'USAAA1200001'
 
 
 @pytest.mark.parametrize("payload", [

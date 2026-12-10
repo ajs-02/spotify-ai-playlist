@@ -1,0 +1,151 @@
+{
+  "sample_id": "3ba5f917cb65ab7dbceb35f6690d63fe0e7669872fd42cea4bdeaafd6f0439f5",
+  "market": "US",
+  "complete": true,
+  "summary": {
+    "denominator": 500,
+    "original_denominator": 500,
+    "resolution": {
+      "available": 500,
+      "missing": 0,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 1.0,
+      "fraction_of_original": 1.0
+    },
+    "bpm": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "key": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "scale": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "key_scale": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "danceability": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "mood": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "genre": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "joint_required": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "joint_all": {
+      "available": 379,
+      "missing": 121,
+      "invalid": 0,
+      "ambiguous": 0,
+      "operational_failure": 0,
+      "not_attempted": 0,
+      "fraction": 0.758,
+      "fraction_of_original": 0.758
+    },
+    "spotify": {
+      "confirmed": 171,
+      "ambiguous": 299,
+      "unavailable": 30,
+      "market_dependent": 0,
+      "operational_failure": 0,
+      "fraction": 0.342,
+      "fraction_of_original": 0.342
+    },
+    "joint_required_spotify": {
+      "available": 142,
+      "operational_failure": 0,
+      "ambiguous": 299,
+      "invalid": 0,
+      "missing": 29,
+      "not_attempted": 0,
+      "unavailable": 30,
+      "market_dependent": 0,
+      "fraction": 0.284,
+      "fraction_of_original": 0.284
+    },
+    "joint_all_spotify": {
+      "available": 142,
+      "operational_failure": 0,
+      "ambiguous": 299,
+      "invalid": 0,
+      "missing": 29,
+      "not_attempted": 0,
+      "unavailable": 30,
+      "market_dependent": 0,
+      "fraction": 0.284,
+      "fraction_of_original": 0.284
+    }
+  },
+  "audio_report_sha256": "cabf17d9fbb2bad34e5ca4f32d4c7d3febc30110725d63b27d909963917b1105",
+  "artifacts": {
+    "identity-requests.jsonl": "4544fb81f341a226ca6209e670081becb19d71bdcb8fa9f8288689691ec64248",
+    "initial-report.json.gz": "b7b192e1bb1b774d098b44838f666347806e0cc9f6c9213af2de577b86bd21d0",
+    "lowercase-isrc-responses.json.gz": "2901231952116d1989d45bd5cf7ef6b4d68de0b881a8b81ace84e97fe5f0060b",
+    "report.json.gz": "8d2a588615b1806a506402e754aeb69c22222b11124312169a6cb3a43c9960b6",
+    "retry-matches.jsonl": "9888f04be7bebe2281fd05440fe812ea664d293a54619cb161d0e3497eecb8e8",
+    "sources.tar": "cd680461c62c58f2655f77c46f659c9e2b4d5251178fa67ad52e5a46b4a76dce"
+  }
+}

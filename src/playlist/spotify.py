@@ -9,7 +9,7 @@ from uuid import UUID
 import httpx
 from mcp.server.fastmcp import FastMCP
 from mcp.types import ToolAnnotations
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from .contracts import Contract, Text
 
@@ -21,7 +21,7 @@ class MatchRecording(Contract):
     recording_id: UUID
     title: Text
     artists: list[Text] = Field(min_length=1)
-    duration_ms: int = Field(gt=0)
+    duration_ms: int | None = Field(gt=0)
     isrcs: list[ISRC] = Field(default_factory=list, max_length=20)
     identity_source: Text
 
@@ -76,6 +76,11 @@ class TrackIdentity(ProviderModel):
 
 class ExternalIds(ProviderModel):
     isrc: ISRC | None = None
+
+    @field_validator('isrc', mode='before')
+    @classmethod
+    def canonical_isrc(cls, value: object) -> object:
+        return value.upper() if isinstance(value, str) else value
 
 
 class ProviderTrack(TrackIdentity):
@@ -192,6 +197,7 @@ def create_server(client: SpotifyClient) -> FastMCP:
                     artists = [a.name for a in track.artists]
                     isrc = track.external_ids.isrc
                     exact = (isrc in recording.isrcs
+                             and recording.duration_ms is not None
                              and _normalized(track.name) == _normalized(recording.title)
                              and {_normalized(a) for a in artists} == {_normalized(a) for a in recording.artists}
                              and abs(track.duration_ms - recording.duration_ms) <= 2000)

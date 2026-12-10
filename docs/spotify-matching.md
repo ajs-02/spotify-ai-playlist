@@ -38,7 +38,7 @@ its own user authorization.
 
 - `recording_id`: normalized MusicBrainz UUID.
 - `title`, `artists`: the exact independently sourced title and artist credits.
-- `duration_ms`: positive independently sourced duration.
+- `duration_ms`: positive independently sourced duration, or explicit `null` if unknown.
 - `isrcs`: independently sourced ISRCs, or an empty list if unavailable.
 - `identity_source`: provenance identifying the independent evidence.
 - `schema_version`: optional, defaults to 1.
@@ -54,6 +54,7 @@ Policy `isrc-title-artists-duration-v1` confirms only one unique Spotify ID with
 an independently supplied ISRC, equal normalized title and complete artist set,
 duration within 2,000 milliseconds, and explicit playability in the requested
 market. Normalization applies Unicode NFKC, case folding, and whitespace only.
+Spotify ISRC strings are converted to uppercase before format validation and comparison.
 It never removes live, remix, remaster, or edition qualifiers. The duration
 tolerance allows encoding differences; it is not a fuzzy version fallback.
 
@@ -64,6 +65,7 @@ approve the substitute described by
 These conservative rules can undercount matches when providers disagree about
 artist credits or release duplicates. Such cases need explicit identity review.
 
+An unknown duration prevents exact confirmation while still permitting search.
 Without an ISRC, title/artist search supplies observations for review, but cannot
 confirm a recording. All search pages are read, up to Spotify's 1,000-result
 search window. A remaining page at that limit is an operational failure, not a

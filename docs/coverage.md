@@ -90,7 +90,8 @@ edition or feature level, even if another relationship resolved the recording.
 Missing and ambiguous matches are completed observations, not command failures.
 An interrupted command can leave an unfinished run directory; rerun the measurement
 with the same sample for a fresh report. Do not interpret an unfinished directory
-as a completed measurement. Spotify matching belongs to its separate follow-up.
+as a completed measurement. [Spotify coverage](spotify-coverage.md) adds exact
+matching and combined metrics to this same frozen study.
 
 The selected submission endpoint is documented in the
 [AcousticBrainz API reference](https://acousticbrainz.readthedocs.io/api.html).

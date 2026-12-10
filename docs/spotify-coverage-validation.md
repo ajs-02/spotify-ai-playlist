@@ -91,3 +91,20 @@ Reproduce the offline artifact audit without credentials:
 The [durable result bundle](../data/coverage/t5-results/README.md) includes both
 reports, source responses, request/retry records, parser diagnostics, and artifact
 hashes. No credentials are included.
+
+## Standards
+
+Review against user-approved base `87c6495` found no documented-standard
+violations. One maintainability suggestion identified duplicated MCP invocation
+and validation in measurement and retry. Both now use a shared boundary helper;
+follow-up review confirmed the finding resolved. JSONL evidence uses explicit LF
+line endings so artifact hashes match Git blobs across platforms.
+After the cleanup, all 47 focused MCP/coverage tests, strict typechecking, and
+the offline report audit passed again. Credential scanning passed for code,
+documentation, and decompressed evidence artifacts.
+
+## Spec
+
+The separate specification review found no missing requirements, incorrect
+behavior, or material scope creep. It independently ran the offline artifact audit.
+The final review has zero remaining standards findings and zero spec findings.

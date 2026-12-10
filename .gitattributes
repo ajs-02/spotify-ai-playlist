@@ -1,3 +1,4 @@
 data/coverage/**/*.json text eol=lf
 data/coverage/t4-results/*.jsonl text eol=lf
 data/coverage/t4-results/README.md text eol=lf
+data/coverage/t5-results/*.jsonl text eol=lf

@@ -70,6 +70,19 @@ def combine_coverage(sample: CoverageSample, audio: Json,
     return report
 
 
+async def _call_match(session: ClientSession, identity: MatchRecording,
+                      market: str, delay: float) -> MatchResult:
+    await asyncio.sleep(delay)
+    response = await session.call_tool('match_recording', {
+        'recording': identity.model_dump(mode='json'), 'market': market})
+    if response.isError:
+        raise ValueError('MCP tool failed')
+    result = MatchResult.model_validate(response.structuredContent)
+    if result.recording_id != identity.recording_id or result.market != market:
+        raise ValueError('MCP identity mismatch')
+    return result
+
+
 async def retry_spotify_coverage(sample: CoverageSample, audio: Json, previous: Json,
                                  output: Path, session: ClientSession, *, delay: float = 1.1) -> Json:
     """Retry only failed MCP calls using their unchanged independent inputs."""
@@ -92,14 +105,7 @@ async def retry_spotify_coverage(sample: CoverageSample, audio: Json, previous: 
             continue
         identity = pending[result.recording_id]
         try:
-            await asyncio.sleep(delay)
-            response = await session.call_tool('match_recording', {
-                'recording': identity.model_dump(mode='json'), 'market': result.market})
-            if response.isError:
-                raise ValueError('MCP tool failed')
-            replacement = MatchResult.model_validate(response.structuredContent)
-            if replacement.recording_id != result.recording_id or replacement.market != result.market:
-                raise ValueError('MCP identity mismatch')
+            replacement = await _call_match(session, identity, result.market, delay)
         except Exception:
             replacement = result.model_copy(update={'reason': 'mcp_failure',
                                                      'checked_at': datetime.now(timezone.utc).isoformat()})
@@ -218,14 +224,7 @@ async def measure_spotify_coverage(sample: CoverageSample, audio: Json, output: 
                                  checked_at=datetime.now(timezone.utc).isoformat())
         else:
             try:
-                await asyncio.sleep(delay)
-                response = await session.call_tool('match_recording', {
-                    'recording': identity.model_dump(mode='json'), 'market': market})
-                if response.isError:
-                    raise ValueError('MCP tool failed')
-                result = MatchResult.model_validate(response.structuredContent)
-                if result.recording_id != recording.recording_id or result.market != market:
-                    raise ValueError('MCP identity mismatch')
+                result = await _call_match(session, identity, market, delay)
             except Exception:
                 # Transport and validation exceptions may contain payloads; persist only a fixed code.
                 result = MatchResult(recording_id=recording.recording_id, market=market,
